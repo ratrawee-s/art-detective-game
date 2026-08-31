@@ -8,43 +8,43 @@
 @import url('https://fonts.googleapis.com/css2?family=Kodchasan:wght@400;500;600;700&display=swap');
 
 :root{
-  --cream:#F6EDDC; --paper:#FFFCF4; --ink:#3A2A1A; --wood-dark:#2E2013; --line:#e2d0ab;
-  --gold:#E0AA3E; --accent:#8A4B2A; --accent-dark:#5E2F16; --good:#3F8A5A; --bad:#C2432E;
+ --cream:#FFF6E5; --paper:#FFFDF7; --ink:#3A2A1A; --wood-dark:#2E2013; --line:#F5C97A;
+ --gold:#FFC94A; --accent:#FF7A45; --accent-dark:#E85A2A; --good:#2FBF6E; --bad:#FF4D5E;
 }
 *{box-sizing:border-box; margin:0; padding:0;}
 body{
-  font-family:'Kodchasan', sans-serif; min-height:100vh; display:flex; align-items:flex-start; justify-content:center;
-  padding:16px; padding-top:max(16px, env(safe-area-inset-top)); padding-bottom:max(16px, env(safe-area-inset-bottom));
-  padding-left:max(16px, env(safe-area-inset-left)); padding-right:max(16px, env(safe-area-inset-right));
-  color:var(--ink); position:relative; overflow-x:hidden; overflow-y:auto; width:100%;
-  background:
-    radial-gradient(circle at 20% 15%, rgba(224,170,62,.18) 0%, transparent 35%),
-    radial-gradient(circle at 80% 10%, rgba(224,170,62,.12) 0%, transparent 30%),
-    radial-gradient(ellipse at 50% -10%, #6b4526 0%, transparent 55%),
-    repeating-linear-gradient(90deg, #1c1409 0px, #1c1409 60px, #241a0f 60px, #241a0f 120px),
-    linear-gradient(180deg, #150e07 0%, #2E2013 100%);
+ font-family:'Kodchasan', sans-serif; min-height:100vh; display:flex; align-items:flex-start; justify-content:center;
+ padding:16px; padding-top:max(16px, env(safe-area-inset-top)); padding-bottom:max(16px, env(safe-area-inset-bottom));
+ padding-left:max(16px, env(safe-area-inset-left)); padding-right:max(16px, env(safe-area-inset-right));
+ color:var(--ink); position:relative; overflow-x:hidden; overflow-y:scroll; width:100%;
+ background:
+ radial-gradient(circle at 15% 10%, rgba(255,201,74,.55) 0%, transparent 40%),
+ radial-gradient(circle at 85% 15%, rgba(255,122,69,.45) 0%, transparent 40%),
+ radial-gradient(circle at 20% 90%, rgba(47,191,110,.35) 0%, transparent 40%),
+ radial-gradient(circle at 90% 85%, rgba(76,143,196,.4) 0%, transparent 40%),
+ linear-gradient(160deg, #FFD873 0%, #FF9E5E 35%, #FF7AA0 65%, #7EC8E3 100%);
 }
 body::before{
-  content:''; position:absolute; inset:0; pointer-events:none; opacity:.35;
-  background-image:
-    radial-gradient(ellipse 90px 130px at 8% 0%, transparent 60%, rgba(0,0,0,.5) 62%),
-    radial-gradient(ellipse 90px 130px at 28% 0%, transparent 60%, rgba(0,0,0,.5) 62%),
-    radial-gradient(ellipse 90px 130px at 48% 0%, transparent 60%, rgba(0,0,0,.5) 62%),
-    radial-gradient(ellipse 90px 130px at 68% 0%, transparent 60%, rgba(0,0,0,.5) 62%),
-    radial-gradient(ellipse 90px 130px at 88% 0%, transparent 60%, rgba(0,0,0,.5) 62%);
-  background-size:100% 160px; background-repeat:no-repeat; background-position:top;
+ content:''; position:absolute; inset:0; pointer-events:none; opacity:.25;
+ background-image:
+ radial-gradient(ellipse 90px 130px at 8% 0%, transparent 60%, rgba(255,255,255,.4) 62%),
+ radial-gradient(ellipse 90px 130px at 28% 0%, transparent 60%, rgba(255,255,255,.4) 62%),
+ radial-gradient(ellipse 90px 130px at 48% 0%, transparent 60%, rgba(255,255,255,.4) 62%),
+ radial-gradient(ellipse 90px 130px at 68% 0%, transparent 60%, rgba(255,255,255,.4) 62%),
+ radial-gradient(ellipse 90px 130px at 88% 0%, transparent 60%, rgba(255,255,255,.4) 62%);
+ background-size:100% 160px; background-repeat:no-repeat; background-position:top;
 }
 body::after{
-  content:''; position:absolute; left:0; right:0; bottom:0; height:120px; pointer-events:none; opacity:.5;
-  background:repeating-linear-gradient(90deg, rgba(0,0,0,.25) 0 40px, rgba(0,0,0,.05) 40px 80px);
-  -webkit-mask-image:linear-gradient(180deg, transparent, #000); mask-image:linear-gradient(180deg, transparent, #000);
+ content:''; position:absolute; left:0; right:0; bottom:0; height:120px; pointer-events:none; opacity:.3;
+ background:repeating-linear-gradient(90deg, rgba(255,255,255,.3) 0 40px, rgba(255,255,255,.05) 40px 80px);
+ -webkit-mask-image:linear-gradient(180deg, transparent, #000); mask-image:linear-gradient(180deg, transparent, #000);
 }
-.dust{ position:absolute; border-radius:50%; background:rgba(224,170,62,.5); pointer-events:none; filter:blur(1px); animation:drift linear infinite; z-index:1; }
+.dust{ position:absolute; border-radius:50%; pointer-events:none; filter:blur(.5px); animation:drift linear infinite; z-index:1; }
 @keyframes drift{ from{ transform:translateY(0) translateX(0); opacity:0;} 10%{opacity:.7;} 90%{opacity:.5;} to{ transform:translateY(-620px) translateX(30px); opacity:0;} }
 
 .stage{ width:100%; max-width:920px; background:var(--cream); border-radius:26px;
-  box-shadow:0 30px 80px rgba(0,0,0,.6), 0 0 0 9px #6b4526, 0 0 0 13px var(--gold), inset 0 0 60px rgba(0,0,0,.08);
-  overflow:hidden; position:relative; min-height:670px; z-index:2; }
+ box-shadow:0 30px 80px rgba(0,0,0,.35), 0 0 0 9px #FF7A45, 0 0 0 13px var(--gold), inset 0 0 60px rgba(0,0,0,.05);
+ overflow:hidden; position:relative; min-height:670px; z-index:2; }
 .screen{ display:none; padding:22px 25px 26px; animation:fadeIn .4s ease; }
 .screen.active{ display:block; }
 @keyframes fadeIn{ from{opacity:0; transform:translateY(10px);} to{opacity:1; transform:translateY(0);} }
@@ -53,14 +53,14 @@ h1,h2,h3{ font-family:'Kodchasan', sans-serif; }
 .door-overlay{ position:absolute; inset:0; z-index:60; display:flex; }
 .door-overlay.hidden{ display:none; }
 .door-panel{ width:50%; height:100%; background:linear-gradient(90deg, #4a2e17 0%, #6b4526 40%, #4a2e17 100%); box-shadow:inset 0 0 40px rgba(0,0,0,.5); transition:transform .7s cubic-bezier(.7,0,.3,1); position:relative; border:6px solid #2b1d12; }
-.door-panel::after{ content:'🔍'; position:absolute; top:50%; font-size:24px; background:var(--gold); width:34px; height:34px; border-radius:50%; display:flex; align-items:center; justify-content:center; box-shadow:0 2px 0 #8a6520; }
+.door-panel::after{ content:''; position:absolute; top:50%; font-size:24px; background:var(--gold); width:34px; height:34px; border-radius:50%; display:flex; align-items:center; justify-content:center; box-shadow:0 2px 0 #8a6520; }
 .door-left{ transform:translateX(0); border-right:none; } .door-left::after{ right:-17px; transform:translateY(-50%); }
 .door-right{ transform:translateX(0); border-left:none; }
 .door-overlay.opening .door-left{ transform:translateX(-100%); }
 .door-overlay.opening .door-right{ transform:translateX(100%); }
 
 .topbar{ display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:12px; flex-wrap:wrap; }
-.dots{ display:flex; gap:4px; flex-wrap:wrap; max-width:210px; }
+.dots{ display:flex; gap:4px; flex-wrap:wrap; max-width:240px; }
 .dot{ width:21px; height:21px; border-radius:50%; cursor:pointer; border:none; display:flex; align-items:center; justify-content:center; font-family:'Kodchasan'; font-weight:700; font-size:9px; color:#fff; background:#d6c39a; box-shadow:0 2px 0 rgba(0,0,0,.2); transition:all .2s ease; }
 .dot.done{ background:var(--good); }
 .dot.active{ transform:scale(1.35); box-shadow:0 0 0 4px rgba(138,75,42,.3); background:var(--accent); }
@@ -83,6 +83,14 @@ h1,h2,h3{ font-family:'Kodchasan', sans-serif; }
 .cover-gallery{ display:flex; gap:8px; justify-content:center; margin:14px 0; flex-wrap:wrap; }
 .cover-gallery img{ width:52px; height:52px; object-fit:cover; border-radius:8px; border:3px solid #fff; box-shadow:0 3px 0 var(--line); transform:rotate(var(--r,0deg)); }
 .cover-gallery img:nth-child(2n){ --r:-4deg; } .cover-gallery img:nth-child(2n+1){ --r:4deg; }
+.cover-decor{ display:flex; justify-content:center; gap:16px; font-size:26px; margin:2px 0 4px; }
+.decor-item{ animation:idleBounce 2.6s ease-in-out infinite; display:inline-block; filter:drop-shadow(0 3px 3px rgba(0,0,0,.25)); }
+.cover-cast{ display:flex; justify-content:center; align-items:flex-end; gap:2px; margin:4px 0 0; }
+.cover-cast > div{ width:78px; filter:drop-shadow(0 6px 6px rgba(0,0,0,.3)); }
+.cover-cast > div:nth-child(1){ animation-delay:0s; margin-bottom:-6px; }
+.cover-cast > div:nth-child(2){ animation-delay:.2s; z-index:2; }
+.cover-cast > div:nth-child(3){ animation-delay:.4s; z-index:2; }
+.cover-cast > div:nth-child(4){ animation-delay:.6s; margin-bottom:-6px; }
 .char-idle{ animation:idleBounce 2.6s ease-in-out infinite; display:inline-block; }
 @keyframes idleBounce{ 0%,100%{transform:translateY(0) rotate(-1deg);} 50%{transform:translateY(-10px) rotate(1deg);} }
 .rocco-hero{ margin:6px 0; filter:drop-shadow(0 8px 10px rgba(0,0,0,.35)); }
@@ -97,6 +105,11 @@ h1,h2,h3{ font-family:'Kodchasan', sans-serif; }
 .btn-sm{ font-size:12.5px; padding:8px 15px; border-radius:10px; }
 
 .rocco-row{ display:flex; align-items:flex-end; gap:9px; margin-top:14px; }
+.room-intro-gate{ margin:6px 0; }
+.rules-card{ background:linear-gradient(180deg,#FFFBF0,#F3E6C8); border:3px dashed var(--gold); border-radius:16px; padding:18px 20px; text-align:center; box-shadow:0 4px 0 var(--line); }
+.rules-title{ font-family:'Kodchasan'; font-weight:700; font-size:15.5px; color:var(--accent-dark); margin-bottom:8px; }
+.rules-text{ font-size:13px; line-height:1.7; color:#5c4a35; text-align:left; }
+.rules-text b{ color:var(--accent-dark); }
 .rocco-avatar-sm{ width:48px; height:48px; flex-shrink:0; }
 .bubble{ background:var(--paper); border-radius:16px 16px 16px 4px; padding:10px 14px; font-size:13px; line-height:1.5; box-shadow:0 3px 0 var(--line), inset 0 1px 0 #fff; flex:1; border:2px solid var(--line); }
 
@@ -108,7 +121,8 @@ h1,h2,h3{ font-family:'Kodchasan', sans-serif; }
 .char-card .char-desc{ font-size:10.5px; color:#6b5643; margin-top:2px; }
 .name-input{ width:100%; max-width:340px; padding:12px 16px; border-radius:14px; border:3px solid var(--line); font-family:'Kodchasan'; font-size:15px; text-align:center; margin:12px auto; display:block; box-shadow:inset 0 2px 4px rgba(0,0,0,.08); }
 .name-input:focus{ outline:none; border-color:var(--gold); }
-.preview-box{ background:var(--paper); border:3px solid var(--line); border-radius:16px; padding:10px; max-width:180px; margin:14px auto; box-shadow:0 4px 0 var(--line); }
+.preview-box{ background:radial-gradient(circle at 50% 30%, #fffdf5, var(--paper)); border:4px dashed var(--gold); border-radius:20px; padding:12px 10px 8px; max-width:190px; margin:14px auto; box-shadow:0 4px 0 var(--line), 0 0 0 4px #fff; }
+.preview-label{ font-family:'Kodchasan'; font-weight:700; font-size:11.5px; color:var(--accent); margin-bottom:4px; }
 .option-row{ display:flex; gap:8px; justify-content:center; margin:8px 0 4px; flex-wrap:wrap; }
 .option-swatch{ width:44px; height:44px; border-radius:12px; cursor:pointer; display:flex; align-items:center; justify-content:center; font-size:18px; border:3px solid var(--line); background:#fff; transition:all .15s ease; }
 .option-swatch:hover{ transform:translateY(-2px); border-color:var(--gold); }
@@ -125,6 +139,7 @@ h1,h2,h3{ font-family:'Kodchasan', sans-serif; }
 
 .grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin:12px 0; }
 .grid.two{ grid-template-columns:repeat(2,1fr); max-width:420px; margin-left:auto; margin-right:auto; }
+.grid.three{ grid-template-columns:repeat(3,1fr); }
 .score-pill{ display:inline-flex; align-items:center; gap:6px; background:linear-gradient(180deg,#fff,#f3e9d2); border-radius:20px; padding:6px 13px; font-family:'Kodchasan'; font-weight:700; font-size:13px; box-shadow:0 2px 0 var(--line); border:1px solid var(--line); }
 .footer-actions{ display:flex; justify-content:space-between; align-items:center; margin-top:15px; gap:8px; flex-wrap:wrap;}
 
@@ -178,8 +193,20 @@ h1,h2,h3{ font-family:'Kodchasan', sans-serif; }
 .certificate-name{ font-family:'Kodchasan'; font-weight:700; font-size:22px; color:var(--wood-dark); margin:6px 0; }
 .certificate-role{ font-size:12.5px; color:#6b5643; }
 
+.id-card{ position:relative; max-width:400px; margin:18px auto; background:linear-gradient(135deg,#FFFDF6,#F3E6C8);
+ border-radius:20px; border:4px solid var(--gold); box-shadow:0 8px 0 var(--line), 0 0 0 3px #fff;
+ padding:16px; display:flex; gap:14px; align-items:stretch; text-align:left; }
+.id-card-medal{ position:absolute; top:-16px; right:-8px; font-size:46px; filter:drop-shadow(0 4px 4px rgba(0,0,0,.35)); animation:idleBounce 2.6s ease-in-out infinite; z-index:3; }
+.id-card-photo{ width:108px; flex-shrink:0; border-radius:12px; border:4px solid var(--accent); background:#fff;
+ display:flex; align-items:center; justify-content:center; overflow:hidden; padding:4px; }
+.id-card-info{ flex:1; display:flex; flex-direction:column; justify-content:center; }
+.id-card-title{ font-family:'Kodchasan'; font-weight:700; font-size:10.5px; color:var(--accent); letter-spacing:.5px; }
+.id-card-name{ font-family:'Kodchasan'; font-weight:700; font-size:19px; color:var(--wood-dark); margin:4px 0 2px; }
+.id-card-role{ font-size:11px; color:#6b5643; margin-bottom:8px; }
+.id-card-stat{ font-family:'Kodchasan'; font-weight:700; font-size:13.5px; margin-top:3px; color:var(--ink); }
+
 .photo-backdrop{ position:relative; width:100%; min-height:400px; margin:16px auto; border-radius:18px; overflow:hidden; border:6px solid #fff; box-shadow:0 10px 0 var(--line), 0 0 0 3px var(--gold);
-  background:linear-gradient(180deg, #8a6a45 0%, #8a6a45 68%, #c9ad7a 68%, #c9ad7a 100%); }
+ background:linear-gradient(180deg, #8a6a45 0%, #8a6a45 68%, #c9ad7a 68%, #c9ad7a 100%); }
 .hang-frame{ position:absolute; top:8%; width:78px; height:98px; background:#2b1d12; border:5px solid var(--gold); border-radius:4px; box-shadow:0 4px 10px rgba(0,0,0,.4); overflow:hidden; }
 .hang-frame img{ width:100%; height:100%; object-fit:cover; }
 .photo-floor{ position:absolute; left:0; right:0; bottom:0; height:32%; background:repeating-linear-gradient(90deg, rgba(0,0,0,.08) 0 44px, rgba(0,0,0,.02) 44px 88px); }
@@ -196,70 +223,70 @@ h1,h2,h3{ font-family:'Kodchasan', sans-serif; }
 .arm-wave{ transform-box: fill-box; transform-origin: bottom right; animation:wave 3.2s ease-in-out infinite; }
 @keyframes wave{ 0%,100%{ transform:rotate(0deg);} 25%{transform:rotate(-5deg);} 50%{ transform:rotate(4deg);} 75%{transform:rotate(-3deg);} }
 /* ============================================================
-   RESPONSIVE — iPad, small phones, landscape phones
-   ============================================================ */
+ RESPONSIVE — iPad, small phones, landscape phones
+ ============================================================ */
 .stage{ margin: 0 auto; }
 
 @media (max-width: 820px){
-  .stage{ max-width: 100%; border-radius:20px; box-shadow:0 16px 40px rgba(0,0,0,.5), 0 0 0 6px #6b4526, 0 0 0 9px var(--gold); }
-  .screen{ padding:18px 16px 20px; }
+ .stage{ max-width: 100%; border-radius:20px; box-shadow:0 16px 40px rgba(0,0,0,.5), 0 0 0 6px #6b4526, 0 0 0 9px var(--gold); }
+ .screen{ padding:18px 16px 20px; }
 }
 
 @media (max-width: 480px){
-  body{ padding:8px; padding-top:max(8px, env(safe-area-inset-top)); padding-bottom:max(8px, env(safe-area-inset-bottom)); }
-  .stage{ border-radius:14px; min-height:auto; box-shadow:0 10px 24px rgba(0,0,0,.5), 0 0 0 4px #6b4526, 0 0 0 6px var(--gold); }
-  .screen{ padding:14px 12px 16px; }
-  .logo{ font-size:26px; }
-  .logo-sub{ font-size:14px; }
-  .story-box{ padding:12px 14px; font-size:12.5px; }
-  .room-title{ font-size:16px; }
-  .room-sub{ font-size:11.5px; }
-  .room-badge{ width:36px; height:36px; font-size:15px; }
-  .btn{ padding:10px 18px; font-size:14px; border-radius:12px; }
-  .btn-sm{ font-size:11.5px; padding:7px 12px; }
-  .footer-actions{ gap:6px; }
-  .grid{ grid-template-columns:repeat(2,1fr); gap:6px; }
-  .match-grid{ grid-template-columns:repeat(2,1fr); gap:6px; }
-  .swatch-grid{ grid-template-columns:repeat(3,1fr); max-width:220px; gap:6px; }
-  .choice-row{ gap:6px; }
-  .choice-btn{ min-width:100px; font-size:12.5px; padding:11px; }
-  .char-grid{ gap:8px; }
-  .char-card{ padding:8px 4px; }
-  .char-card .char-name{ font-size:11.5px; }
-  .char-card .char-desc{ font-size:9px; }
-  .dots{ max-width:170px; gap:3px; }
-  .dot{ width:18px; height:18px; font-size:8px; }
-  .evidence-label{ display:none; }
-  .topbar-score, .topbar-keys{ font-size:10.5px; padding:4px 8px; }
-  .rocco-avatar-sm{ width:40px; height:40px; }
-  .bubble{ font-size:12px; padding:9px 12px; }
-  .art-card .label{ font-size:9px; }
-  .hotspot{ width:28px; height:28px; }
-  .option-swatch{ width:38px; height:38px; font-size:15px; }
-  .photo-backdrop{ min-height:280px; }
-  .hang-frame{ width:48px; height:60px; }
-  .photo-character{ width:100px; left:4%; }
-  .photo-info-plaque{ padding:8px 12px; min-width:110px; right:3%; }
-  .photo-info-plaque .pname{ font-size:14px; }
-  .photo-info-plaque .pstats{ font-size:11px; }
-  .cover-gallery img{ width:40px; height:40px; }
-  .certificate{ padding:14px 14px; }
+ body{ padding:8px; padding-top:max(8px, env(safe-area-inset-top)); padding-bottom:max(8px, env(safe-area-inset-bottom)); }
+ .stage{ border-radius:14px; min-height:auto; box-shadow:0 10px 24px rgba(0,0,0,.5), 0 0 0 4px #6b4526, 0 0 0 6px var(--gold); }
+ .screen{ padding:14px 12px 16px; }
+ .logo{ font-size:26px; }
+ .logo-sub{ font-size:14px; }
+ .story-box{ padding:12px 14px; font-size:12.5px; }
+ .room-title{ font-size:16px; }
+ .room-sub{ font-size:11.5px; }
+ .room-badge{ width:36px; height:36px; font-size:15px; }
+ .btn{ padding:10px 18px; font-size:14px; border-radius:12px; }
+ .btn-sm{ font-size:11.5px; padding:7px 12px; }
+ .footer-actions{ gap:6px; }
+ .grid{ grid-template-columns:repeat(2,1fr); gap:6px; }
+ .match-grid{ grid-template-columns:repeat(2,1fr); gap:6px; }
+ .swatch-grid{ grid-template-columns:repeat(3,1fr); max-width:220px; gap:6px; }
+ .choice-row{ gap:6px; }
+ .choice-btn{ min-width:100px; font-size:12.5px; padding:11px; }
+ .char-grid{ gap:8px; }
+ .char-card{ padding:8px 4px; }
+ .char-card .char-name{ font-size:11.5px; }
+ .char-card .char-desc{ font-size:9px; }
+ .dots{ max-width:200px; gap:3px; }
+ .dot{ width:18px; height:18px; font-size:8px; }
+ .evidence-label{ display:none; }
+ .topbar-score, .topbar-keys{ font-size:10.5px; padding:4px 8px; }
+ .rocco-avatar-sm{ width:40px; height:40px; }
+ .bubble{ font-size:12px; padding:9px 12px; }
+ .art-card .label{ font-size:9px; }
+ .hotspot{ width:28px; height:28px; }
+ .option-swatch{ width:38px; height:38px; font-size:15px; }
+ .photo-backdrop{ min-height:280px; }
+ .hang-frame{ width:48px; height:60px; }
+ .photo-character{ width:100px; left:4%; }
+ .photo-info-plaque{ padding:8px 12px; min-width:110px; right:3%; }
+ .photo-info-plaque .pname{ font-size:14px; }
+ .photo-info-plaque .pstats{ font-size:11px; }
+ .cover-gallery img{ width:40px; height:40px; }
+ .certificate{ padding:14px 14px; }
 }
 
 @media (max-width: 360px){
-  .grid{ grid-template-columns:repeat(2,1fr); }
-  .swatch-grid{ grid-template-columns:repeat(3,1fr); max-width:190px; }
-  .choice-row{ flex-direction:column; }
-  .choice-btn{ min-width:0; }
+ .grid{ grid-template-columns:repeat(2,1fr); }
+ .swatch-grid{ grid-template-columns:repeat(3,1fr); max-width:190px; }
+ .choice-row{ flex-direction:column; }
+ .choice-btn{ min-width:0; }
 }
 
 /* short / landscape phones: prioritize vertical breathing room */
 @media (max-height: 500px) and (orientation: landscape){
-  body{ align-items:flex-start; }
-  .rocco-hero{ width:90px !important; }
-  .story-box{ margin:8px auto; padding:10px 14px; }
-  .cover-gallery{ margin:8px 0; }
-  .photo-backdrop{ min-height:240px; }
+ body{ align-items:flex-start; }
+ .rocco-hero{ width:90px !important; }
+ .story-box{ margin:8px auto; padding:10px 14px; }
+ .cover-gallery{ margin:8px 0; }
+ .photo-backdrop{ min-height:240px; }
 }
 </style>
 </head>
@@ -267,946 +294,1103 @@ h1,h2,h3{ font-family:'Kodchasan', sans-serif; }
 
 <div class="stage" id="stage">
 
-  <div class="door-overlay hidden" id="doorOverlay">
-    <div class="door-panel door-left"></div>
-    <div class="door-panel door-right"></div>
-  </div>
+ <div class="door-overlay hidden" id="doorOverlay">
+ <div class="door-panel door-left"></div>
+ <div class="door-panel door-right"></div>
+ </div>
 
-  <div class="celebrate" id="celebrate">
-    <div class="celebrate-card">
-      <div class="celebrate-icon">🎉</div>
-      <div class="celebrate-title" id="celebrateTitle">ตอบถูกต้อง!</div>
-      <div class="celebrate-clue" id="celebrateClue"></div>
-      <div class="celebrate-key" id="celebrateKey"></div>
-      <div class="celebrate-timer" id="celebrateTimerText"></div>
-      <div class="timer-bar-outer"><div class="timer-bar-inner" id="celebrateTimerBar"></div></div>
-    </div>
-  </div>
+ <div class="celebrate" id="celebrate">
+ <div class="celebrate-card">
+ <div class="celebrate-icon"></div>
+ <div class="celebrate-title" id="celebrateTitle">ตอบถูกต้อง!</div>
+ <div class="celebrate-clue" id="celebrateClue"></div>
+ <div class="celebrate-key" id="celebrateKey"></div>
+ <div class="celebrate-timer" id="celebrateTimerText"></div>
+ <div class="timer-bar-outer"><div class="timer-bar-inner" id="celebrateTimerBar"></div></div>
+ </div>
+ </div>
 
-  <div class="screen active" id="screen-intro">
-    <div class="intro">
-      <div class="rocco-hero char-idle" id="roccoHero"></div>
-      <div class="logo">ART DETECTIVE</div>
-      <div class="logo-sub">คดีปริศนาในพิพิธภัณฑ์</div>
-      <div class="cover-gallery" id="coverGallery"></div>
-      <div class="story-box">
-        เมื่อคืนภาพวาดชื่อดังชิ้นหนึ่งหายไปจากผนังพิพิธภัณฑ์อย่างลึกลับ!
-        Rocco แรคคูนนักสืบประจำพิพิธภัณฑ์จะพาคุณไขคดีผ่าน 10 ห้องปริศนา แต่ละห้องมีหลายข้อให้ไข
-        ตอบถูกตั้งแต่ครั้งแรกจะได้รับกุญแจพิเศษ ทุกห้องที่ผ่านจะเผยเบาะแสใหม่และเปิดประตูสู่ห้องถัดไป
-        สุดท้ายคุณจะต้องทายให้ได้ว่าภาพที่หายไปคือภาพอะไร!
-      </div>
-      <button class="btn" onclick="goToScreen('screen-character')">ถัดไป: เลือกตัวละคร ▶</button>
-      <p style="margin-top:14px; font-size:12px; color:#a8926f;">จัดทำโดย ครูเนเน่ ดลภา สุทธินิภาชัย</p>
-    </div>
-  </div>
+ <div class="screen active" id="screen-intro">
+ <div class="intro">
+ <div class="cover-cast" id="coverCast"></div>
+ <div class="cover-decor">
+ <span class="decor-item" style="animation-delay:0s;"></span>
+ <span class="decor-item" style="animation-delay:.3s;"></span>
+ <span class="decor-item" style="animation-delay:.6s;"></span>
+ <span class="decor-item" style="animation-delay:.9s;"></span>
+ <span class="decor-item" style="animation-delay:1.2s;"></span>
+ </div>
+ <div class="logo">ART QUEST</div>
+ <div class="logo-sub">คดีปริศนาในพิพิธภัณฑ์</div>
+ <div class="cover-gallery" id="coverGallery"></div>
+ <div class="story-box">
+ เมื่อคืนภาพวาดชื่อดังชิ้นหนึ่งหายไปจากผนังพิพิธภัณฑ์อย่างลึกลับ!
+ Rocco แรคคูนนักสืบประจำพิพิธภัณฑ์จะพาคุณไขคดีผ่าน 9 ห้องปริศนา แต่ละห้องมีหลายข้อให้ไข
+ ตอบถูกตั้งแต่ครั้งแรกจะได้รับกุญแจพิเศษ ทุกห้องที่ผ่านจะเผยเบาะแสใหม่และเปิดประตูสู่ห้องถัดไป
+ สุดท้ายคุณจะต้องทายให้ได้ว่าภาพที่หายไปคือภาพอะไร!
+ </div>
+ <button class="btn" onclick="goToScreen('screen-character')">ถัดไป: เลือกตัวละคร ▶</button>
+ <p style="margin-top:14px; font-size:12px; color:#a8926f;">เกม ART QUEST</p>
+ </div>
+ </div>
 
-  <div class="screen" id="screen-character">
-    <div class="intro">
-      <h2 style="color:var(--wood-dark);">🎭 เลือกตัวละครนักสืบของคุณ</h2>
-      <p style="font-size:13px; color:#6b5643; margin-top:4px;">เลือกตัวการ์ตูน แต่งตัว และตั้งชื่อ ก่อนออกไปไขคดีกับ Rocco</p>
-      <div class="char-grid" id="charGrid"></div>
+ <div class="screen" id="screen-character">
+ <div class="intro">
+ <h2 style="color:var(--wood-dark);">🕵️ เลือกตัวละครนักสืบของคุณ</h2>
+ <p style="font-size:13px; color:#6b5643; margin-top:4px;">เลือกตัวการ์ตูน แต่งตัว และตั้งชื่อ ก่อนออกไปไขคดีกับ Rocco</p>
+ <div class="char-grid" id="charGrid"></div>
 
-      <div class="preview-box">
-        <div class="char-idle" id="charPreview"></div>
-      </div>
+ <div class="preview-box">
+ <div class="preview-label">✨ แต่งตัวให้น่ารัก ✨</div>
+ <div class="char-idle" id="charPreview"></div>
+ </div>
 
-      <p class="hint" style="text-align:center;">💇 ทรงผม</p>
-      <div class="option-row" id="hairOptions"></div>
-      <p class="hint" style="text-align:center;">👕 ชุด</p>
-      <div class="option-row" id="outfitOptions"></div>
-      <p class="hint" style="text-align:center;">🎀 เครื่องประดับ</p>
-      <div class="option-row" id="accessoryOptions"></div>
+ <p class="hint" style="text-align:center;">💇‍♀️ ทรงผม</p>
+ <div class="option-row" id="hairOptions"></div>
+ <p class="hint" style="text-align:center;">👕 ชุด</p>
+ <div class="option-row" id="outfitOptions"></div>
+ <p class="hint" style="text-align:center;">🎀 เครื่องประดับ</p>
+ <div class="option-row" id="accessoryOptions"></div>
 
-      <input type="text" class="name-input" id="playerNameInput" placeholder="ตั้งชื่อตัวละครของคุณ..." maxlength="20">
-      <button class="btn" onclick="confirmCharacterAndStart()">เริ่มภารกิจ ▶</button>
-    </div>
-  </div>
+ <input type="text" class="name-input" id="playerNameInput" placeholder="ตั้งชื่อตัวละครของคุณ..." maxlength="20">
+ <button class="btn" onclick="confirmCharacterAndStart()">เริ่มภารกิจ ▶</button>
+ </div>
+ </div>
 
-  <div id="roomsContainer"></div>
+ <div id="roomsContainer"></div>
 
-  <div class="screen" id="screen-guess">
-    <div class="intro">
-      <div class="rocco-hero char-idle" id="roccoHeroGuess" style="width:110px; margin:0 auto;"></div>
-      <h2 style="color:var(--wood-dark);">🔎 เฉลยคดี</h2>
-      <p style="margin:8px 0; color:#6b5643; font-size:13.5px; max-width:480px; margin-left:auto; margin-right:auto;">
-        รวบรวมเบาะแสทั้งหมดแล้ว จากทุกสิ่งที่คุณพบ คุณคิดว่าภาพวาดที่หายไปคือภาพอะไร? พิมพ์ชื่อภาพลงในช่องด้านล่าง
-      </p>
-      <input type="text" class="guess-input" id="guessInput" placeholder="พิมพ์ชื่อภาพวาด...">
-      <button class="btn" onclick="checkGuess()">ยืนยันคำตอบ 🔑</button>
-      <div class="feedback" id="fb-guess" style="justify-content:center; margin-top:12px;"></div>
-    </div>
-  </div>
+ <div class="screen" id="screen-guess">
+ <div class="intro">
+ <div class="rocco-hero char-idle" id="roccoHeroGuess" style="width:110px; margin:0 auto;"></div>
+ <h2 style="color:var(--wood-dark);">🔍 เฉลยคดี</h2>
+ <p style="margin:8px 0; color:#6b5643; font-size:13.5px; max-width:480px; margin-left:auto; margin-right:auto;">
+ รวบรวมเบาะแสทั้งหมดแล้ว จากภาพทั้ง 3 นี้ คุณคิดว่าภาพไหนคือภาพที่หายไปกันแน่?
+ </p>
+ <div class="grid three" id="guessOptions" style="max-width:480px; margin:12px auto;"></div>
+ <button class="btn" onclick="checkGuess()">ยืนยันคำตอบ ✔️</button>
+ <div class="feedback" id="fb-guess" style="justify-content:center; margin-top:12px;"></div>
+ </div>
+ </div>
 
-  <div class="screen" id="screen-end">
-    <div class="intro">
-      <div class="rocco-hero char-idle" id="roccoHeroEnd" style="width:110px; margin:0 auto;"></div>
-      <h1 style="color:var(--wood-dark);">CASE CLOSED!</h1>
-      <p style="margin:8px 0 6px; color:#6b5643; font-size:13.5px;" id="endStoryText"></p>
-      <img class="reveal-painting" id="revealPainting" src="" alt="The Scream">
+ <div class="screen" id="screen-end">
+ <div class="intro">
+ <div class="rocco-hero char-idle" id="roccoHeroEnd" style="width:110px; margin:0 auto;"></div>
+ <h1 style="color:var(--wood-dark);">CASE CLOSED!</h1>
+ <p style="margin:8px 0 6px; color:#6b5643; font-size:13.5px;" id="endStoryText"></p>
+ <img class="reveal-painting" id="revealPainting" src="" alt="The Scream">
 
-      <div class="certificate">
-        <div class="certificate-title">🏆 ใบรับรองนักสืบศิลป์ 🏆</div>
-        <p style="font-family:'Kodchasan'; font-weight:700; font-size:19px; margin-top:10px;" id="finalScoreText"></p>
-        <p style="font-family:'Kodchasan'; font-weight:700; color:var(--accent); font-size:13px;" id="keyText"></p>
-        <p style="font-family:'Kodchasan'; font-weight:700; color:var(--accent);" id="rankText"></p>
-      </div>
+ <div class="clue-log">
+ <strong style="font-family:'Kodchasan';">📓 สมุดบันทึกเบาะแสของนักสืบ</strong>
+ <ul id="clueLogList" style="margin-top:6px;"></ul>
+ </div>
+ <button class="btn" style="margin-top:8px;" onclick="showPhotoScreen()">ดูบัตรนักสืบของฉัน 🪪</button>
+ </div>
+ </div>
 
-      <div class="clue-log">
-        <strong style="font-family:'Kodchasan';">📋 สมุดบันทึกเบาะแสของนักสืบ</strong>
-        <ul id="clueLogList" style="margin-top:6px;"></ul>
-      </div>
-      <button class="btn" style="margin-top:8px;" onclick="showPhotoScreen()">ถ่ายภาพที่ระลึก 📸</button>
-    </div>
-  </div>
-
-  <div class="screen" id="screen-photo">
-    <div class="intro">
-      <h2 style="color:var(--wood-dark);">📸 ภาพที่ระลึกจากพิพิธภัณฑ์</h2>
-      <div class="photo-backdrop" id="photoBackdrop">
-        <div class="hang-frame" style="left:6%;"><img src="" data-art="0" alt=""></div>
-        <div class="hang-frame" style="left:38%;"><img src="" data-art="1" alt=""></div>
-        <div class="hang-frame" style="left:70%;"><img src="" data-art="2" alt=""></div>
-        <div class="photo-floor"></div>
-        <div class="char-idle photo-character" id="photoAvatar"></div>
-        <div class="photo-info-plaque">
-          <div class="pname" id="photoPlaqueName"></div>
-          <div class="prole" id="photoPlaqueRole"></div>
-          <div class="pstats" id="photoPlaqueStats"></div>
-        </div>
-      </div>
-      <button class="btn" style="margin-top:6px;" onclick="location.reload()">เล่นอีกครั้ง</button>
-    </div>
-  </div>
+ <div class="screen" id="screen-photo">
+ <div class="intro">
+ <h2 style="color:var(--wood-dark);">🪪 บัตรประจำตัวนักสืบ</h2>
+ <div class="id-card">
+ <div class="id-card-medal" id="idCardMedal" style="display:none;"></div>
+ <div class="id-card-photo"><div class="char-idle" id="photoAvatar"></div></div>
+ <div class="id-card-info">
+ <div class="id-card-title">🎖️ ART QUEST · บัตรนักสืบศิลป์</div>
+ <div class="id-card-name" id="photoPlaqueName"></div>
+ <div class="id-card-role" id="photoPlaqueRole"></div>
+ <div class="id-card-stat" id="photoPlaqueStats"></div>
+ <div class="id-card-stat" id="photoPlaqueRank" style="color:var(--accent);"></div>
+ </div>
+ </div>
+ <button class="btn" style="margin-top:10px;" onclick="location.reload()">เล่นอีกครั้ง</button>
+ </div>
+ </div>
 
 </div>
 
 <script>
 /* ============================================================
-   SOUND ENGINE — cute click / character voice / mystery clue chime
-   ============================================================ */
+ SOUND ENGINE — cute click / character voice / mystery clue chime
+ ============================================================ */
 let audioCtx = null;
 function getAudioCtx(){ if(!audioCtx){ audioCtx = new (window.AudioContext||window.webkitAudioContext)(); } return audioCtx; }
 function playTone(freq, duration, type, startDelay, vol){
-  type = type||'sine'; startDelay = startDelay||0; vol = vol===undefined?0.13:vol;
-  try{
-    const ctx = getAudioCtx();
-    const osc = ctx.createOscillator(); const gain = ctx.createGain();
-    osc.type = type; osc.frequency.value = freq;
-    osc.connect(gain); gain.connect(ctx.destination);
-    const t0 = ctx.currentTime + startDelay;
-    gain.gain.setValueAtTime(vol, t0);
-    gain.gain.exponentialRampToValueAtTime(0.001, t0+duration);
-    osc.start(t0); osc.stop(t0+duration+0.03);
-  }catch(e){}
+ type = type||'sine'; startDelay = startDelay||0; vol = vol===undefined?0.13:vol;
+ try{
+ const ctx = getAudioCtx();
+ const osc = ctx.createOscillator(); const gain = ctx.createGain();
+ osc.type = type; osc.frequency.value = freq;
+ osc.connect(gain); gain.connect(ctx.destination);
+ const t0 = ctx.currentTime + startDelay;
+ gain.gain.setValueAtTime(vol, t0);
+ gain.gain.exponentialRampToValueAtTime(0.001, t0+duration);
+ osc.start(t0); osc.stop(t0+duration+0.03);
+ }catch(e){}
 }
 function playClick(){ playTone(950, 0.05, 'square', 0, 0.07); }
 function playClueSound(){ playTone(392,0.28,'sine',0,0.11); playTone(294,0.4,'sine',0.22,0.11); }
 const CHAR_SOUNDS = {
-  bear:    ()=>{ playTone(170,0.2,'sine',0,0.12); playTone(130,0.26,'sine',0.16,0.12); },
-  rabbit:  ()=>{ playTone(760,0.08,'triangle',0,0.12); playTone(980,0.1,'triangle',0.09,0.12); },
-  raccoon: ()=>{ playTone(520,0.1,'square',0,0.1); playTone(670,0.12,'square',0.1,0.1); },
-  squirrel:()=>{ playTone(880,0.06,'triangle',0,0.12); playTone(1080,0.07,'triangle',0.06,0.12); playTone(960,0.07,'triangle',0.13,0.12); },
+ bear: ()=>{ playTone(170,0.2,'sine',0,0.12); playTone(130,0.26,'sine',0.16,0.12); },
+ rabbit: ()=>{ playTone(760,0.08,'triangle',0,0.12); playTone(980,0.1,'triangle',0.09,0.12); },
+ raccoon: ()=>{ playTone(520,0.1,'square',0,0.1); playTone(670,0.12,'square',0.1,0.1); },
+ squirrel:()=>{ playTone(880,0.06,'triangle',0,0.12); playTone(1080,0.07,'triangle',0.06,0.12); playTone(960,0.07,'triangle',0.13,0.12); },
 };
 function playCharacterSound(id){ if(CHAR_SOUNDS[id]) CHAR_SOUNDS[id](); }
 document.addEventListener('click', function(e){
-  const btn = e.target.closest('.btn, .choice-btn, .art-card, .match-chip, .swatch-box, .dot, .char-card, .hotspot');
-  if(btn) playClick();
+ const btn = e.target.closest('.btn, .choice-btn, .art-card, .match-chip, .swatch-box, .dot, .char-card, .hotspot');
+ if(btn) playClick();
 });
 
 for(let i=0;i<14;i++){
-  const d = document.createElement('div'); d.className='dust';
-  const s = 2+Math.random()*4;
-  d.style.width=s+'px'; d.style.height=s+'px'; d.style.left = Math.random()*100+'vw'; d.style.bottom = '-20px';
-  d.style.animationDuration = (10+Math.random()*14)+'s'; d.style.animationDelay = (Math.random()*10)+'s';
-  document.body.appendChild(d);
+ const d = document.createElement('div'); d.className='dust';
+ const s = 2+Math.random()*4;
+ const colors = ['#FFC94A','#FF7A45','#2FBF6E','#4C8FC4','#FF7AA0','#fff'];
+ d.style.background = colors[Math.floor(Math.random()*colors.length)];
+ d.style.width=s+'px'; d.style.height=s+'px'; d.style.left = Math.random()*100+'vw'; d.style.bottom = '-20px';
+ d.style.animationDuration = (10+Math.random()*14)+'s'; d.style.animationDelay = (Math.random()*10)+'s';
+ document.body.appendChild(d);
 }
 
 /* ============================================================
-   CHARACTER SVGs — Rocco (raccoon host/player), Bear, Rabbit, Squirrel
-   ============================================================ */
+ CHARACTER SVGs — Rocco (raccoon host/player), Bear, Rabbit, Squirrel
+ ============================================================ */
 /* ============================================================
-   CHARACTER CUSTOMIZATION — 5 hairstyles, 5 outfit colors, 5 accessories
-   ============================================================ */
+ CHARACTER CUSTOMIZATION — 5 hairstyles, 5 outfit colors, 5 accessories
+ ============================================================ */
 const OUTFITS = [
-  {id:'brown', label:'น้ำตาล (ดั้งเดิม)', swatch:'#7a5230'},
-  {id:'red', label:'แดง', color:'#a13a2e'},
-  {id:'blue', label:'น้ำเงิน', color:'#2f4a7a'},
-  {id:'green', label:'เขียว', color:'#3d6b4a'},
-  {id:'purple', label:'ม่วง', color:'#6b4ca0'},
+ {id:'brown', label:'น้ำตาล (ดั้งเดิม)', swatch:'#7a5230'},
+ {id:'red', label:'แดง', color:'#a13a2e'},
+ {id:'blue', label:'น้ำเงิน', color:'#2f4a7a'},
+ {id:'green', label:'เขียว', color:'#3d6b4a'},
+ {id:'purple', label:'ม่วง', color:'#6b4ca0'},
 ];
 const HAIRSTYLES = [
-  {id:'none', label:'ไม่มี', icon:'—'},
-  {id:'bow_pink', label:'โบว์ชมพู', icon:'🎀'},
-  {id:'bow_blue', label:'โบว์ฟ้า', icon:'🎀'},
-  {id:'tuft', label:'ปอยผม', icon:'💇'},
-  {id:'headband', label:'ผ้าคาดผม', icon:'👑'},
+ {id:'none', label:'ไม่มี', icon:'—'},
+ {id:'bow_pink', label:'โบว์ชมพู', icon:'🎀'},
+ {id:'bow_blue', label:'โบว์ฟ้า', icon:'🦋'},
+ {id:'tuft', label:'ปอยผม', icon:'🍃'},
+ {id:'headband', label:'ผ้าคาดผม', icon:'👑'},
 ];
 const ACCESSORIES = [
-  {id:'none', label:'ไม่มี', icon:'—'},
-  {id:'glasses', label:'แว่นตา', icon:'👓'},
-  {id:'tophat', label:'หมวกทรงสูง', icon:'🎩'},
-  {id:'magnifier', label:'แว่นขยาย', icon:'🔍'},
-  {id:'bowtie', label:'หูกระต่าย', icon:'🎗️'},
+ {id:'none', label:'ไม่มี', icon:'—'},
+ {id:'glasses', label:'แว่นตา', icon:'👓'},
+ {id:'tophat', label:'หมวกทรงสูง', icon:'🎩'},
+ {id:'magnifier', label:'แว่นขยาย', icon:'🔎'},
+ {id:'bowtie', label:'หูกระต่าย', icon:'👔'},
 ];
 function renderOutfitOverlay(id){
-  id = id || 'brown';
-  if(id==='brown') return '';
-  const o = OUTFITS.find(x=>x.id===id) || OUTFITS[0];
-  return `<path d="M58 168 Q100 182 142 168 L138 212 Q100 224 62 212 Z" fill="${o.color}" opacity="0.9"/>`;
+ id = id || 'brown';
+ if(id==='brown') return '';
+ const o = OUTFITS.find(x=>x.id===id) || OUTFITS[0];
+ return `<path d="M58 168 Q100 182 142 168 L138 212 Q100 224 62 212 Z" fill="${o.color}" opacity="0.9"/>`;
 }
 function renderHairOverlay(id){
-  switch(id){
-    case 'bow_pink': return `<path d="M76 24 l16 11 -16 11 -6 -11z" fill="#E86A9A"/><path d="M124 24 l-16 11 16 11 6 -11z" fill="#E86A9A"/><circle cx="100" cy="35" r="7" fill="#C24D80"/>`;
-    case 'bow_blue': return `<path d="M76 24 l16 11 -16 11 -6 -11z" fill="#5C9BD1"/><path d="M124 24 l-16 11 16 11 6 -11z" fill="#5C9BD1"/><circle cx="100" cy="35" r="7" fill="#3F7AB0"/>`;
-    case 'tuft': return `<path d="M82 16 Q100 -2 118 16 Q108 8 100 18 Q92 8 82 16 Z" fill="#5c4030"/>`;
-    case 'headband': return `<rect x="50" y="24" width="100" height="11" rx="5.5" fill="#E0AA3E"/><circle cx="100" cy="22" r="8" fill="#E0AA3E"/>`;
-    default: return '';
-  }
+ switch(id){
+ case 'bow_pink': return `<path d="M76 24 l16 11 -16 11 -6 -11z" fill="#E86A9A"/><path d="M124 24 l-16 11 16 11 6 -11z" fill="#E86A9A"/><circle cx="100" cy="35" r="7" fill="#C24D80"/>`;
+ case 'bow_blue': return `<path d="M76 24 l16 11 -16 11 -6 -11z" fill="#5C9BD1"/><path d="M124 24 l-16 11 16 11 6 -11z" fill="#5C9BD1"/><circle cx="100" cy="35" r="7" fill="#3F7AB0"/>`;
+ case 'tuft': return `<path d="M82 16 Q100 -2 118 16 Q108 8 100 18 Q92 8 82 16 Z" fill="#5c4030"/>`;
+ case 'headband': return `<rect x="50" y="24" width="100" height="11" rx="5.5" fill="#E0AA3E"/><circle cx="100" cy="22" r="8" fill="#E0AA3E"/>`;
+ default: return '';
+ }
 }
 function renderAccessoryOverlay(id){
-  switch(id){
-    case 'glasses': return `<circle cx="76" cy="98" r="16" fill="none" stroke="#2b2b28" stroke-width="4"/><circle cx="124" cy="98" r="16" fill="none" stroke="#2b2b28" stroke-width="4"/><line x1="90" y1="98" x2="110" y2="98" stroke="#2b2b28" stroke-width="4"/>`;
-    case 'tophat': return `<ellipse cx="100" cy="46" rx="48" ry="9" fill="#2b1d12"/><rect x="76" y="10" width="48" height="38" rx="6" fill="#2b1d12"/><rect x="74" y="40" width="52" height="8" fill="#E0AA3E"/>`;
-    case 'magnifier': return `<circle cx="168" cy="150" r="18" fill="rgba(255,255,255,.3)" stroke="#2b1d12" stroke-width="5"/><line x1="180" y1="163" x2="196" y2="179" stroke="#5c4030" stroke-width="7" stroke-linecap="round"/>`;
-    case 'bowtie': return `<path d="M82 176 l17 9 -17 9 -6 -9z" fill="#C2432E"/><path d="M118 176 l-17 9 17 9 6 -9z" fill="#C2432E"/><circle cx="100" cy="185" r="5" fill="#8A2E20"/>`;
-    default: return '';
-  }
+ switch(id){
+ case 'glasses': return `<circle cx="76" cy="98" r="16" fill="none" stroke="#2b2b28" stroke-width="4"/><circle cx="124" cy="98" r="16" fill="none" stroke="#2b2b28" stroke-width="4"/><line x1="90" y1="98" x2="110" y2="98" stroke="#2b2b28" stroke-width="4"/>`;
+ case 'tophat': return `<ellipse cx="100" cy="46" rx="48" ry="9" fill="#2b1d12"/><rect x="76" y="10" width="48" height="38" rx="6" fill="#2b1d12"/><rect x="74" y="40" width="52" height="8" fill="#E0AA3E"/>`;
+ case 'magnifier': return `<circle cx="168" cy="150" r="18" fill="rgba(255,255,255,.3)" stroke="#2b1d12" stroke-width="5"/><line x1="180" y1="163" x2="196" y2="179" stroke="#5c4030" stroke-width="7" stroke-linecap="round"/>`;
+ case 'bowtie': return `<path d="M82 176 l17 9 -17 9 -6 -9z" fill="#C2432E"/><path d="M118 176 l-17 9 17 9 6 -9z" fill="#C2432E"/><circle cx="100" cy="185" r="5" fill="#8A2E20"/>`;
+ default: return '';
+ }
 }
 let customization = { hair:'none', outfit:'brown', accessory:'none' };
 
 function roccoSVG(size, custom){
-  return `
-  <svg width="${size}" height="${size*1.15}" viewBox="0 0 200 230" xmlns="http://www.w3.org/2000/svg">
-    <ellipse cx="100" cy="217" rx="70" ry="11" fill="rgba(0,0,0,.18)"/>
-    <!-- ringed tail -->
-    <g class="tail-wiggle" transform="rotate(26 172 168)">
-      <rect x="160" y="120" width="27" height="96" rx="13.5" fill="#D8D2BE"/>
-      <rect x="160" y="128" width="27" height="12" rx="6" fill="#4A4638"/>
-      <rect x="160" y="150" width="27" height="12" rx="6" fill="#4A4638"/>
-      <rect x="160" y="172" width="27" height="12" rx="6" fill="#4A4638"/>
-      <rect x="160" y="194" width="27" height="14" rx="7" fill="#33312A"/>
-    </g>
-    <!-- detective coat body -->
-    <path d="M40 226 L48 158 Q100 136 152 158 L160 226 Z" fill="#7a5230"/>
-    <path d="M83 162 L100 226 L117 162 Z" fill="#F5EEDC"/>
-    <path d="M48 158 L83 162 L72 184 Z" fill="#583c22"/>
-    <path d="M152 158 L117 162 L128 184 Z" fill="#583c22"/>
-    <circle cx="100" cy="196" r="4" fill="#33312A"/><circle cx="100" cy="210" r="4" fill="#33312A"/>
-    <!-- arm holding magnifying glass -->
-    <g class="arm-wave">
-      <path d="M148 168 Q176 150 183 122" stroke="#7a5230" stroke-width="15" fill="none" stroke-linecap="round"/>
-      <ellipse cx="185" cy="117" rx="12" ry="11" fill="#D8D2BE"/>
-      <circle cx="179" cy="88" r="25" fill="rgba(255,255,255,.35)" stroke="#3E2A16" stroke-width="6"/>
-      <circle cx="179" cy="88" r="25" fill="none" stroke="#E0AA3E" stroke-width="2.5"/>
-      <line x1="195" y1="105" x2="186" y2="116" stroke="#5c4030" stroke-width="9" stroke-linecap="round"/>
-    </g>
-    <!-- rounded raccoon ears -->
-    <circle cx="52" cy="52" r="24" fill="#8F8770"/>
-    <circle cx="52" cy="55" r="13" fill="#E8E2CD"/>
-    <circle cx="148" cy="52" r="24" fill="#8F8770"/>
-    <circle cx="148" cy="55" r="13" fill="#E8E2CD"/>
-    <!-- head: soft grey raccoon fur -->
-    <ellipse cx="100" cy="108" rx="70" ry="62" fill="#ACA48C"/>
-    <!-- cream muzzle -->
-    <ellipse cx="100" cy="134" rx="38" ry="30" fill="#F5EFDD"/>
-    <!-- blush -->
-    <ellipse cx="58" cy="126" rx="9" ry="6" fill="#E39A86" opacity=".5"/>
-    <ellipse cx="142" cy="126" rx="9" ry="6" fill="#E39A86" opacity=".5"/>
-    <!-- nose + mouth -->
-    <ellipse cx="100" cy="126" rx="10" ry="7" fill="#2C2A24"/>
-    <path d="M100 132 Q100 142 88 145" stroke="#5c5847" stroke-width="3" fill="none" stroke-linecap="round"/>
-    <path d="M100 132 Q100 142 112 145" stroke="#5c5847" stroke-width="3" fill="none" stroke-linecap="round"/>
-    <!-- whiskers -->
-    <line x1="66" y1="132" x2="30" y2="126" stroke="#c9c3ae" stroke-width="2"/>
-    <line x1="66" y1="140" x2="30" y2="142" stroke="#c9c3ae" stroke-width="2"/>
-    <line x1="134" y1="132" x2="170" y2="126" stroke="#c9c3ae" stroke-width="2"/>
-    <line x1="134" y1="140" x2="170" y2="142" stroke="#c9c3ae" stroke-width="2"/>
-    <!-- classic raccoon mask: teardrop patches around each eye -->
-    <ellipse cx="70" cy="96" rx="26" ry="30" fill="#2C2A24" transform="rotate(-6 70 96)"/>
-    <ellipse cx="130" cy="96" rx="26" ry="30" fill="#2C2A24" transform="rotate(6 130 96)"/>
-    <!-- cream eyebrow streaks above mask -->
-    <path d="M50 74 Q70 60 90 76" stroke="#E8E2CD" stroke-width="5" fill="none" stroke-linecap="round"/>
-    <path d="M150 74 Q130 60 110 76" stroke="#E8E2CD" stroke-width="5" fill="none" stroke-linecap="round"/>
-    <!-- big cute sparkly eyes -->
-    <g class="eye-blink"><circle cx="70" cy="94" r="15" fill="#fff"/><circle cx="73" cy="97" r="7.5" fill="#221f1a"/><circle cx="76" cy="92" r="2.6" fill="#fff"/><circle cx="69" cy="100" r="1.4" fill="#fff" opacity=".8"/></g>
-    <g class="eye-blink"><circle cx="130" cy="94" r="15" fill="#fff"/><circle cx="127" cy="97" r="7.5" fill="#221f1a"/><circle cx="124" cy="92" r="2.6" fill="#fff"/><circle cx="131" cy="100" r="1.4" fill="#fff" opacity=".8"/></g>
-    <!-- detective hat, slightly tilted -->
-    <g transform="rotate(-4 100 38)">
-      <ellipse cx="100" cy="52" rx="64" ry="14" fill="#4a3527"/>
-      <rect x="70" y="10" width="60" height="46" rx="14" fill="#5c4030"/>
-      <rect x="68" y="44" width="64" height="9" fill="#2b1d12"/>
-    </g>
-    ${renderOutfitOverlay(custom&&custom.outfit)}${renderHairOverlay(custom&&custom.hair)}${renderAccessoryOverlay(custom&&custom.accessory)}
-  </svg>`;
+ return `
+ <svg width="${size}" height="${size*1.15}" viewBox="0 0 200 230" xmlns="http://www.w3.org/2000/svg">
+ <ellipse cx="100" cy="217" rx="70" ry="11" fill="rgba(0,0,0,.18)"/>
+ <!-- ringed tail -->
+ <g class="tail-wiggle" transform="rotate(26 172 168)">
+ <rect x="160" y="120" width="27" height="96" rx="13.5" fill="#D8D2BE"/>
+ <rect x="160" y="128" width="27" height="12" rx="6" fill="#4A4638"/>
+ <rect x="160" y="150" width="27" height="12" rx="6" fill="#4A4638"/>
+ <rect x="160" y="172" width="27" height="12" rx="6" fill="#4A4638"/>
+ <rect x="160" y="194" width="27" height="14" rx="7" fill="#33312A"/>
+ </g>
+ <!-- detective coat body -->
+ <path d="M40 226 L48 158 Q100 136 152 158 L160 226 Z" fill="#7a5230"/>
+ <path d="M83 162 L100 226 L117 162 Z" fill="#F5EEDC"/>
+ <path d="M48 158 L83 162 L72 184 Z" fill="#583c22"/>
+ <path d="M152 158 L117 162 L128 184 Z" fill="#583c22"/>
+ <circle cx="100" cy="196" r="4" fill="#33312A"/><circle cx="100" cy="210" r="4" fill="#33312A"/>
+ <!-- arm holding magnifying glass -->
+ <g class="arm-wave">
+ <path d="M148 168 Q176 150 183 122" stroke="#7a5230" stroke-width="15" fill="none" stroke-linecap="round"/>
+ <ellipse cx="185" cy="117" rx="12" ry="11" fill="#D8D2BE"/>
+ <circle cx="179" cy="88" r="25" fill="rgba(255,255,255,.35)" stroke="#3E2A16" stroke-width="6"/>
+ <circle cx="179" cy="88" r="25" fill="none" stroke="#E0AA3E" stroke-width="2.5"/>
+ <line x1="195" y1="105" x2="186" y2="116" stroke="#5c4030" stroke-width="9" stroke-linecap="round"/>
+ </g>
+ <!-- rounded raccoon ears -->
+ <circle cx="52" cy="52" r="24" fill="#8F8770"/>
+ <circle cx="52" cy="55" r="13" fill="#E8E2CD"/>
+ <circle cx="148" cy="52" r="24" fill="#8F8770"/>
+ <circle cx="148" cy="55" r="13" fill="#E8E2CD"/>
+ <!-- head: soft grey raccoon fur -->
+ <ellipse cx="100" cy="108" rx="70" ry="62" fill="#ACA48C"/>
+ <!-- cream muzzle -->
+ <ellipse cx="100" cy="134" rx="38" ry="30" fill="#F5EFDD"/>
+ <!-- blush -->
+ <ellipse cx="58" cy="126" rx="9" ry="6" fill="#E39A86" opacity=".5"/>
+ <ellipse cx="142" cy="126" rx="9" ry="6" fill="#E39A86" opacity=".5"/>
+ <!-- nose + mouth -->
+ <ellipse cx="100" cy="126" rx="10" ry="7" fill="#2C2A24"/>
+ <path d="M100 132 Q100 142 88 145" stroke="#5c5847" stroke-width="3" fill="none" stroke-linecap="round"/>
+ <path d="M100 132 Q100 142 112 145" stroke="#5c5847" stroke-width="3" fill="none" stroke-linecap="round"/>
+ <!-- whiskers -->
+ <line x1="66" y1="132" x2="30" y2="126" stroke="#c9c3ae" stroke-width="2"/>
+ <line x1="66" y1="140" x2="30" y2="142" stroke="#c9c3ae" stroke-width="2"/>
+ <line x1="134" y1="132" x2="170" y2="126" stroke="#c9c3ae" stroke-width="2"/>
+ <line x1="134" y1="140" x2="170" y2="142" stroke="#c9c3ae" stroke-width="2"/>
+ <!-- classic raccoon mask: teardrop patches around each eye -->
+ <ellipse cx="70" cy="96" rx="26" ry="30" fill="#2C2A24" transform="rotate(-6 70 96)"/>
+ <ellipse cx="130" cy="96" rx="26" ry="30" fill="#2C2A24" transform="rotate(6 130 96)"/>
+ <!-- cream eyebrow streaks above mask -->
+ <path d="M50 74 Q70 60 90 76" stroke="#E8E2CD" stroke-width="5" fill="none" stroke-linecap="round"/>
+ <path d="M150 74 Q130 60 110 76" stroke="#E8E2CD" stroke-width="5" fill="none" stroke-linecap="round"/>
+ <!-- big cute sparkly eyes -->
+ <g class="eye-blink"><circle cx="70" cy="94" r="15" fill="#fff"/><circle cx="73" cy="97" r="7.5" fill="#221f1a"/><circle cx="76" cy="92" r="2.6" fill="#fff"/><circle cx="69" cy="100" r="1.4" fill="#fff" opacity=".8"/></g>
+ <g class="eye-blink"><circle cx="130" cy="94" r="15" fill="#fff"/><circle cx="127" cy="97" r="7.5" fill="#221f1a"/><circle cx="124" cy="92" r="2.6" fill="#fff"/><circle cx="131" cy="100" r="1.4" fill="#fff" opacity=".8"/></g>
+ <!-- detective hat, slightly tilted -->
+ <g transform="rotate(-4 100 38)">
+ <ellipse cx="100" cy="52" rx="64" ry="14" fill="#4a3527"/>
+ <rect x="70" y="10" width="60" height="46" rx="14" fill="#5c4030"/>
+ <rect x="68" y="44" width="64" height="9" fill="#2b1d12"/>
+ </g>
+ ${renderOutfitOverlay(custom&&custom.outfit)}${renderHairOverlay(custom&&custom.hair)}${renderAccessoryOverlay(custom&&custom.accessory)}
+ </svg>`;
 }
 function bearSVG(size, custom){
-  return `
-  <svg width="${size}" height="${size*1.15}" viewBox="0 0 200 230" xmlns="http://www.w3.org/2000/svg">
-    <ellipse cx="100" cy="217" rx="70" ry="11" fill="rgba(0,0,0,.18)"/>
-    <path d="M44 226 L50 164 Q100 144 150 164 L156 226 Z" fill="#8a5a34"/>
-    <path d="M83 168 L100 226 L117 168 Z" fill="#F0E4CE"/>
-    <g class="arm-wave">
-      <path d="M138 190 Q150 178 150 160" stroke="#8a5a34" stroke-width="14" fill="none" stroke-linecap="round"/>
-      <circle cx="150" cy="150" r="20" fill="#cfe8f0" opacity=".7" stroke="#6b4ca0" stroke-width="3"/>
-      <circle cx="144" cy="144" r="5" fill="#fff" opacity=".8"/>
-      <path d="M132 178 Q150 186 168 178" stroke="#5c4030" stroke-width="6" fill="none" stroke-linecap="round"/>
-    </g>
-    <circle cx="46" cy="60" r="22" fill="#9a6a3e"/><circle cx="46" cy="63" r="11" fill="#5c3d20"/>
-    <circle cx="154" cy="60" r="22" fill="#9a6a3e"/><circle cx="154" cy="63" r="11" fill="#5c3d20"/>
-    <ellipse cx="100" cy="110" rx="66" ry="60" fill="#a9764a"/>
-    <ellipse cx="100" cy="132" rx="34" ry="26" fill="#EAD9BA"/>
-    <ellipse cx="100" cy="140" rx="9" ry="6" fill="#332a1f"/>
-    <path d="M100 145 Q100 152 92 154" stroke="#4a3527" stroke-width="3" fill="none" stroke-linecap="round"/>
-    <path d="M100 145 Q100 152 108 154" stroke="#4a3527" stroke-width="3" fill="none" stroke-linecap="round"/>
-    <g class="eye-blink"><circle cx="76" cy="100" r="11" fill="#fff"/><circle cx="79" cy="103" r="5.5" fill="#221f1a"/><circle cx="81" cy="99" r="1.8" fill="#fff"/></g>
-    <g class="eye-blink"><circle cx="124" cy="100" r="11" fill="#fff"/><circle cx="121" cy="103" r="5.5" fill="#221f1a"/><circle cx="119" cy="99" r="1.8" fill="#fff"/></g>
-    <path d="M50 150 Q100 172 150 150 L146 168 Q100 186 54 168 Z" fill="#6b4ca0"/>
-    <path d="M95 155 l4 8 8 1 -6 6 1 8 -7 -4 -7 4 1 -8 -6 -6 8 -1 z" fill="#f4d35e"/>
-    ${renderOutfitOverlay(custom&&custom.outfit)}${renderHairOverlay(custom&&custom.hair)}${renderAccessoryOverlay(custom&&custom.accessory)}
-  </svg>`;
+ return `
+ <svg width="${size}" height="${size*1.15}" viewBox="0 0 200 230" xmlns="http://www.w3.org/2000/svg">
+ <ellipse cx="100" cy="217" rx="70" ry="11" fill="rgba(0,0,0,.18)"/>
+ <path d="M44 226 L50 164 Q100 144 150 164 L156 226 Z" fill="#8a5a34"/>
+ <path d="M83 168 L100 226 L117 168 Z" fill="#F0E4CE"/>
+ <g class="arm-wave">
+ <path d="M138 190 Q150 178 150 160" stroke="#8a5a34" stroke-width="14" fill="none" stroke-linecap="round"/>
+ <circle cx="150" cy="150" r="20" fill="#cfe8f0" opacity=".7" stroke="#6b4ca0" stroke-width="3"/>
+ <circle cx="144" cy="144" r="5" fill="#fff" opacity=".8"/>
+ <path d="M132 178 Q150 186 168 178" stroke="#5c4030" stroke-width="6" fill="none" stroke-linecap="round"/>
+ </g>
+ <circle cx="46" cy="60" r="22" fill="#9a6a3e"/><circle cx="46" cy="63" r="11" fill="#5c3d20"/>
+ <circle cx="154" cy="60" r="22" fill="#9a6a3e"/><circle cx="154" cy="63" r="11" fill="#5c3d20"/>
+ <ellipse cx="100" cy="110" rx="66" ry="60" fill="#a9764a"/>
+ <ellipse cx="100" cy="132" rx="34" ry="26" fill="#EAD9BA"/>
+ <ellipse cx="100" cy="140" rx="9" ry="6" fill="#332a1f"/>
+ <path d="M100 145 Q100 152 92 154" stroke="#4a3527" stroke-width="3" fill="none" stroke-linecap="round"/>
+ <path d="M100 145 Q100 152 108 154" stroke="#4a3527" stroke-width="3" fill="none" stroke-linecap="round"/>
+ <g class="eye-blink"><circle cx="76" cy="100" r="11" fill="#fff"/><circle cx="79" cy="103" r="5.5" fill="#221f1a"/><circle cx="81" cy="99" r="1.8" fill="#fff"/></g>
+ <g class="eye-blink"><circle cx="124" cy="100" r="11" fill="#fff"/><circle cx="121" cy="103" r="5.5" fill="#221f1a"/><circle cx="119" cy="99" r="1.8" fill="#fff"/></g>
+ <path d="M50 150 Q100 172 150 150 L146 168 Q100 186 54 168 Z" fill="#6b4ca0"/>
+ <path d="M95 155 l4 8 8 1 -6 6 1 8 -7 -4 -7 4 1 -8 -6 -6 8 -1 z" fill="#f4d35e"/>
+ ${renderOutfitOverlay(custom&&custom.outfit)}${renderHairOverlay(custom&&custom.hair)}${renderAccessoryOverlay(custom&&custom.accessory)}
+ </svg>`;
 }
 function rabbitSVG(size, custom){
-  return `
-  <svg width="${size}" height="${size*1.15}" viewBox="0 0 200 230" xmlns="http://www.w3.org/2000/svg">
-    <ellipse cx="100" cy="217" rx="70" ry="11" fill="rgba(0,0,0,.18)"/>
-    <path d="M46 226 L52 166 Q100 148 148 166 L154 226 Z" fill="#e9e2d2"/>
-    <path d="M84 170 L100 226 L116 170 Z" fill="#fff"/>
-    <g class="arm-wave">
-      <path d="M136 188 Q152 176 158 156" stroke="#e9e2d2" stroke-width="13" fill="none" stroke-linecap="round"/>
-      <path d="M158 156 l14 -20" stroke="#5c4030" stroke-width="4" stroke-linecap="round"/>
-      <path d="M172 136 l4 -6" stroke="#e0aa3e" stroke-width="4" stroke-linecap="round"/>
-    </g>
-    <rect x="60" y="182" width="34" height="24" rx="3" fill="#8A4B2A"/>
-    <rect x="62" y="184" width="30" height="20" rx="2" fill="#F3E6C8"/>
-    <path d="M62 70 Q40 10 62 4 Q80 10 78 62 Z" fill="#efe9dc"/>
-    <path d="M66 66 Q52 20 65 14 Q75 20 72 60 Z" fill="#e0a9b0"/>
-    <path d="M138 70 Q160 10 138 4 Q120 10 122 62 Z" fill="#efe9dc"/>
-    <path d="M134 66 Q148 20 135 14 Q125 20 128 60 Z" fill="#e0a9b0"/>
-    <ellipse cx="100" cy="112" rx="62" ry="56" fill="#f2ece0"/>
-    <ellipse cx="100" cy="132" rx="30" ry="22" fill="#fff"/>
-    <ellipse cx="100" cy="140" rx="7" ry="5" fill="#332a1f"/>
-    <path d="M100 144 Q100 150 92 151" stroke="#8a6f52" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-    <path d="M100 144 Q100 150 108 151" stroke="#8a6f52" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-    <circle cx="78" cy="102" r="14" fill="none" stroke="#4a3527" stroke-width="3"/>
-    <circle cx="122" cy="102" r="14" fill="none" stroke="#4a3527" stroke-width="3"/>
-    <line x1="92" y1="102" x2="108" y2="102" stroke="#4a3527" stroke-width="3"/>
-    <g class="eye-blink"><circle cx="78" cy="102" r="8" fill="#fff"/><circle cx="80" cy="104" r="4.5" fill="#221f1a"/></g>
-    <g class="eye-blink"><circle cx="122" cy="102" r="8" fill="#fff"/><circle cx="120" cy="104" r="4.5" fill="#221f1a"/></g>
-    <ellipse cx="66" cy="122" rx="8" ry="5" fill="#e39a86" opacity=".5"/>
-    <ellipse cx="134" cy="122" rx="8" ry="5" fill="#e39a86" opacity=".5"/>
-    ${renderOutfitOverlay(custom&&custom.outfit)}${renderHairOverlay(custom&&custom.hair)}${renderAccessoryOverlay(custom&&custom.accessory)}
-  </svg>`;
+ return `
+ <svg width="${size}" height="${size*1.15}" viewBox="0 0 200 230" xmlns="http://www.w3.org/2000/svg">
+ <ellipse cx="100" cy="217" rx="70" ry="11" fill="rgba(0,0,0,.18)"/>
+ <path d="M46 226 L52 166 Q100 148 148 166 L154 226 Z" fill="#e9e2d2"/>
+ <path d="M84 170 L100 226 L116 170 Z" fill="#fff"/>
+ <g class="arm-wave">
+ <path d="M136 188 Q152 176 158 156" stroke="#e9e2d2" stroke-width="13" fill="none" stroke-linecap="round"/>
+ <path d="M158 156 l14 -20" stroke="#5c4030" stroke-width="4" stroke-linecap="round"/>
+ <path d="M172 136 l4 -6" stroke="#e0aa3e" stroke-width="4" stroke-linecap="round"/>
+ </g>
+ <rect x="60" y="182" width="34" height="24" rx="3" fill="#8A4B2A"/>
+ <rect x="62" y="184" width="30" height="20" rx="2" fill="#F3E6C8"/>
+ <path d="M62 70 Q40 10 62 4 Q80 10 78 62 Z" fill="#efe9dc"/>
+ <path d="M66 66 Q52 20 65 14 Q75 20 72 60 Z" fill="#e0a9b0"/>
+ <path d="M138 70 Q160 10 138 4 Q120 10 122 62 Z" fill="#efe9dc"/>
+ <path d="M134 66 Q148 20 135 14 Q125 20 128 60 Z" fill="#e0a9b0"/>
+ <ellipse cx="100" cy="112" rx="62" ry="56" fill="#f2ece0"/>
+ <ellipse cx="100" cy="132" rx="30" ry="22" fill="#fff"/>
+ <ellipse cx="100" cy="140" rx="7" ry="5" fill="#332a1f"/>
+ <path d="M100 144 Q100 150 92 151" stroke="#8a6f52" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+ <path d="M100 144 Q100 150 108 151" stroke="#8a6f52" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+ <circle cx="78" cy="102" r="14" fill="none" stroke="#4a3527" stroke-width="3"/>
+ <circle cx="122" cy="102" r="14" fill="none" stroke="#4a3527" stroke-width="3"/>
+ <line x1="92" y1="102" x2="108" y2="102" stroke="#4a3527" stroke-width="3"/>
+ <g class="eye-blink"><circle cx="78" cy="102" r="8" fill="#fff"/><circle cx="80" cy="104" r="4.5" fill="#221f1a"/></g>
+ <g class="eye-blink"><circle cx="122" cy="102" r="8" fill="#fff"/><circle cx="120" cy="104" r="4.5" fill="#221f1a"/></g>
+ <ellipse cx="66" cy="122" rx="8" ry="5" fill="#e39a86" opacity=".5"/>
+ <ellipse cx="134" cy="122" rx="8" ry="5" fill="#e39a86" opacity=".5"/>
+ ${renderOutfitOverlay(custom&&custom.outfit)}${renderHairOverlay(custom&&custom.hair)}${renderAccessoryOverlay(custom&&custom.accessory)}
+ </svg>`;
 }
 function squirrelSVG(size, custom){
-  return `
-  <svg width="${size}" height="${size*1.15}" viewBox="0 0 200 230" xmlns="http://www.w3.org/2000/svg">
-    <ellipse cx="100" cy="217" rx="70" ry="11" fill="rgba(0,0,0,.18)"/>
-    <g class="tail-wiggle" transform="rotate(-18 165 130)">
-      <path d="M150 190 Q210 190 205 110 Q200 60 155 70 Q190 90 180 130 Q172 170 130 168 Z" fill="#c97b3d"/>
-      <path d="M150 190 Q195 190 192 120 Q188 80 158 85 Q182 100 174 130 Q168 160 135 160 Z" fill="#8a5222"/>
-    </g>
-    <path d="M46 226 L52 166 Q100 148 148 166 L154 226 Z" fill="#c97b3d"/>
-    <path d="M84 170 L100 226 L116 170 Z" fill="#F3E6C8"/>
-    <g class="arm-wave">
-      <path d="M132 190 Q150 180 154 160" stroke="#c97b3d" stroke-width="13" fill="none" stroke-linecap="round"/>
-      <circle cx="156" cy="150" r="13" fill="none" stroke="#5c4030" stroke-width="5"/>
-      <line x1="165" y1="159" x2="176" y2="170" stroke="#5c4030" stroke-width="6" stroke-linecap="round"/>
-    </g>
-    <path d="M50 70 Q40 34 62 32 Q76 40 68 68 Z" fill="#a9622c"/>
-    <path d="M150 70 Q160 34 138 32 Q124 40 132 68 Z" fill="#a9622c"/>
-    <ellipse cx="100" cy="110" rx="62" ry="56" fill="#c97b3d"/>
-    <ellipse cx="100" cy="130" rx="30" ry="22" fill="#F3E6C8"/>
-    <ellipse cx="100" cy="138" rx="7" ry="5" fill="#332a1f"/>
-    <path d="M100 142 Q100 148 92 149" stroke="#7a4a20" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-    <path d="M100 142 Q100 148 108 149" stroke="#7a4a20" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-    <g class="eye-blink"><circle cx="78" cy="100" r="10" fill="#fff"/><circle cx="80" cy="103" r="5" fill="#221f1a"/><circle cx="82" cy="99" r="1.6" fill="#fff"/></g>
-    <g class="eye-blink"><circle cx="122" cy="100" r="10" fill="#fff"/><circle cx="120" cy="103" r="5" fill="#221f1a"/><circle cx="118" cy="99" r="1.6" fill="#fff"/></g>
-    <ellipse cx="100" cy="58" rx="58" ry="12" fill="#5c7a4a"/>
-    <rect x="74" y="24" width="52" height="36" rx="12" fill="#6f9159"/>
-    <rect x="72" y="52" width="56" height="8" fill="#3f5730"/>
-    ${renderOutfitOverlay(custom&&custom.outfit)}${renderHairOverlay(custom&&custom.hair)}${renderAccessoryOverlay(custom&&custom.accessory)}
-  </svg>`;
+ return `
+ <svg width="${size}" height="${size*1.15}" viewBox="0 0 200 230" xmlns="http://www.w3.org/2000/svg">
+ <ellipse cx="100" cy="217" rx="70" ry="11" fill="rgba(0,0,0,.18)"/>
+ <g class="tail-wiggle" transform="rotate(-18 165 130)">
+ <path d="M150 190 Q210 190 205 110 Q200 60 155 70 Q190 90 180 130 Q172 170 130 168 Z" fill="#c97b3d"/>
+ <path d="M150 190 Q195 190 192 120 Q188 80 158 85 Q182 100 174 130 Q168 160 135 160 Z" fill="#8a5222"/>
+ </g>
+ <path d="M46 226 L52 166 Q100 148 148 166 L154 226 Z" fill="#c97b3d"/>
+ <path d="M84 170 L100 226 L116 170 Z" fill="#F3E6C8"/>
+ <g class="arm-wave">
+ <path d="M132 190 Q150 180 154 160" stroke="#c97b3d" stroke-width="13" fill="none" stroke-linecap="round"/>
+ <circle cx="156" cy="150" r="13" fill="none" stroke="#5c4030" stroke-width="5"/>
+ <line x1="165" y1="159" x2="176" y2="170" stroke="#5c4030" stroke-width="6" stroke-linecap="round"/>
+ </g>
+ <path d="M50 70 Q40 34 62 32 Q76 40 68 68 Z" fill="#a9622c"/>
+ <path d="M150 70 Q160 34 138 32 Q124 40 132 68 Z" fill="#a9622c"/>
+ <ellipse cx="100" cy="110" rx="62" ry="56" fill="#c97b3d"/>
+ <ellipse cx="100" cy="130" rx="30" ry="22" fill="#F3E6C8"/>
+ <ellipse cx="100" cy="138" rx="7" ry="5" fill="#332a1f"/>
+ <path d="M100 142 Q100 148 92 149" stroke="#7a4a20" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+ <path d="M100 142 Q100 148 108 149" stroke="#7a4a20" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+ <g class="eye-blink"><circle cx="78" cy="100" r="10" fill="#fff"/><circle cx="80" cy="103" r="5" fill="#221f1a"/><circle cx="82" cy="99" r="1.6" fill="#fff"/></g>
+ <g class="eye-blink"><circle cx="122" cy="100" r="10" fill="#fff"/><circle cx="120" cy="103" r="5" fill="#221f1a"/><circle cx="118" cy="99" r="1.6" fill="#fff"/></g>
+ <ellipse cx="100" cy="58" rx="58" ry="12" fill="#5c7a4a"/>
+ <rect x="74" y="24" width="52" height="36" rx="12" fill="#6f9159"/>
+ <rect x="72" y="52" width="56" height="8" fill="#3f5730"/>
+ ${renderOutfitOverlay(custom&&custom.outfit)}${renderHairOverlay(custom&&custom.hair)}${renderAccessoryOverlay(custom&&custom.accessory)}
+ </svg>`;
 }
 document.querySelectorAll('.rocco-hero').forEach(el=> el.innerHTML = roccoSVG(el.dataset.size||135));
 function stampRoccoBubbles(){
-  const charObj = CHARACTERS.find(c=>c.id===selectedCharacter) || CHARACTERS[2];
-  document.querySelectorAll('.rocco-avatar-sm').forEach(el=>{ el.innerHTML = charObj.svg(48, customization); });
+ const charObj = CHARACTERS.find(c=>c.id===selectedCharacter) || CHARACTERS[2];
+ document.querySelectorAll('.rocco-avatar-sm').forEach(el=>{ el.innerHTML = charObj.svg(48, customization); });
 }
 
 const CHARACTERS = [
-  {id:'bear', name:'หมีนักทำนาย', desc:'สัญชาตญาณเฉียบคม มองเห็นสิ่งที่คนอื่นมองข้าม', svg:bearSVG},
-  {id:'rabbit', name:'กระต่ายนักเขียน', desc:'ช่างสังเกตและจดบันทึกทุกเบาะแส', svg:rabbitSVG},
-  {id:'raccoon', name:'แรคคูนนักสืบ', desc:'ผู้เชี่ยวชาญด้านการไขคดีในพิพิธภัณฑ์', svg:roccoSVG},
-  {id:'squirrel', name:'กระรอกนักหา', desc:'นักสำรวจผู้เก่งเรื่องค้นหาของหาย', svg:squirrelSVG},
+ {id:'bear', name:'หมีนักทำนาย', desc:'สัญชาตญาณเฉียบคม มองเห็นสิ่งที่คนอื่นมองข้าม', svg:bearSVG},
+ {id:'rabbit', name:'กระต่ายนักเขียน', desc:'ช่างสังเกตและจดบันทึกทุกเบาะแส', svg:rabbitSVG},
+ {id:'raccoon', name:'แรคคูนนักสืบ', desc:'ผู้เชี่ยวชาญด้านการไขคดีในพิพิธภัณฑ์', svg:roccoSVG},
+ {id:'squirrel', name:'กระรอกนักหา', desc:'นักสำรวจผู้เก่งเรื่องค้นหาของหาย', svg:squirrelSVG},
 ];
 let selectedCharacter = 'raccoon';
+document.getElementById('coverCast').innerHTML = [
+ CHARACTERS.find(c=>c.id==='bear'),
+ CHARACTERS.find(c=>c.id==='rabbit'),
+ CHARACTERS.find(c=>c.id==='raccoon'),
+ CHARACTERS.find(c=>c.id==='squirrel'),
+].map(c=>`<div class="char-idle">${c.svg(78)}</div>`).join('');
 function renderCharGrid(){
-  const grid = document.getElementById('charGrid'); grid.innerHTML='';
-  CHARACTERS.forEach(c=>{
-    const card = document.createElement('div');
-    card.className = 'char-card' + (c.id===selectedCharacter ? ' selected' : '');
-    card.innerHTML = `<div class="char-idle">${c.svg(70)}</div><div class="char-name">${c.name}</div><div class="char-desc">${c.desc}</div>`;
-    card.onclick = ()=>{ selectedCharacter = c.id; renderCharGrid(); playCharacterSound(c.id); updatePreview(); };
-    grid.appendChild(card);
-  });
-  updatePreview();
+ const grid = document.getElementById('charGrid'); grid.innerHTML='';
+ CHARACTERS.forEach(c=>{
+ const card = document.createElement('div');
+ card.className = 'char-card' + (c.id===selectedCharacter ? ' selected' : '');
+ card.innerHTML = `<div class="char-idle">${c.svg(70)}</div><div class="char-name">${c.name}</div><div class="char-desc">${c.desc}</div>`;
+ card.onclick = ()=>{ selectedCharacter = c.id; renderCharGrid(); playCharacterSound(c.id); updatePreview(); };
+ grid.appendChild(card);
+ });
+ updatePreview();
 }
 function updatePreview(){
-  const charObj = CHARACTERS.find(c=>c.id===selectedCharacter) || CHARACTERS[2];
-  const el = document.getElementById('charPreview');
-  if(el) el.innerHTML = charObj.svg(120, customization);
+ const charObj = CHARACTERS.find(c=>c.id===selectedCharacter) || CHARACTERS[2];
+ const el = document.getElementById('charPreview');
+ if(el) el.innerHTML = charObj.svg(120, customization);
 }
 function renderOptionRow(containerId, options, key, isColorSwatch){
-  const row = document.getElementById(containerId);
-  row.innerHTML='';
-  options.forEach(o=>{
-    const sw = document.createElement('div');
-    sw.className = 'option-swatch' + (customization[key]===o.id ? ' selected' : '');
-    if(isColorSwatch && o.id!=='brown'){ sw.style.background = o.color; sw.title = o.label; }
-    else if(isColorSwatch && o.id==='brown'){ sw.style.background = o.swatch; sw.title = o.label; }
-    else { sw.textContent = o.icon; sw.title = o.label; }
-    sw.onclick = ()=>{ customization[key] = o.id; renderOptionRow(containerId, options, key, isColorSwatch); updatePreview(); playClick(); };
-    row.appendChild(sw);
-  });
+ const row = document.getElementById(containerId);
+ row.innerHTML='';
+ options.forEach(o=>{
+ const sw = document.createElement('div');
+ sw.className = 'option-swatch' + (customization[key]===o.id ? ' selected' : '');
+ if(isColorSwatch && o.id!=='brown'){ sw.style.background = o.color; sw.title = o.label; }
+ else if(isColorSwatch && o.id==='brown'){ sw.style.background = o.swatch; sw.title = o.label; }
+ else { sw.textContent = o.icon; sw.title = o.label; }
+ sw.onclick = ()=>{ customization[key] = o.id; renderOptionRow(containerId, options, key, isColorSwatch); updatePreview(); playClick(); };
+ row.appendChild(sw);
+ });
 }
 function renderCustomizationUI(){
-  renderOptionRow('hairOptions', HAIRSTYLES, 'hair', false);
-  renderOptionRow('outfitOptions', OUTFITS, 'outfit', true);
-  renderOptionRow('accessoryOptions', ACCESSORIES, 'accessory', false);
+ renderOptionRow('hairOptions', HAIRSTYLES, 'hair', false);
+ renderOptionRow('outfitOptions', OUTFITS, 'outfit', true);
+ renderOptionRow('accessoryOptions', ACCESSORIES, 'accessory', false);
 }
 renderCharGrid();
 renderCustomizationUI();
 let playerName = '';
 function confirmCharacterAndStart(){
-  playerName = document.getElementById('playerNameInput').value.trim() || 'นักสืบตัวน้อย';
-  currentIndex=0; viewIndex=0;
-  doorTransition(()=> showRoomAt(0), 150, 700);
+ playerName = document.getElementById('playerNameInput').value.trim() || 'นักสืบตัวน้อย';
+ currentIndex=0; viewIndex=0;
+ doorTransition(()=> showRoomAt(0), 150, 700);
 }
 
 /* ============================================================
-   ARTWORK (public-domain, Wikimedia Commons)
-   ============================================================ */
+ ARTWORK (public-domain, Wikimedia Commons)
+ ============================================================ */
 const WIKI = 'https://commons.wikimedia.org/wiki/Special:FilePath/';
+/* ============================================================
+ SIMPLE CONCEPT ICONS — clean custom illustrations (not famous artwork),
+ used everywhere except Room 3, which keeps the specific real paintings requested.
+ ============================================================ */
+const ICON_SHAPES = ['circle','square','triangle'];
+const ICON_PALETTE = ['#8A4B2A','#2F7A6B','#8A2E3B','#6B7A2F','#2F4A7A'];
+function iconShape(cx,cy,r,shape,color){
+ if(shape==='square') return `<rect x="${cx-r}" y="${cy-r}" width="${r*2}" height="${r*2}" fill="${color}"/>`;
+ if(shape==='triangle') return `<polygon points="${cx},${cy-r} ${cx-r},${cy+r} ${cx+r},${cy+r}" fill="${color}"/>`;
+ return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${color}"/>`;
+}
+function iconSVG(type, variant){
+ variant = variant||0;
+ const shape = ICON_SHAPES[variant % ICON_SHAPES.length];
+ const color = ICON_PALETTE[variant % ICON_PALETTE.length];
+ let shapes = '', bg = '#F3E9D2';
+ switch(type){
+ case 'sym': shapes = iconShape(55,75,26,shape,color)+iconShape(145,75,26,shape,color)+`<line x1="100" y1="15" x2="100" y2="135" stroke="#C9B48A" stroke-width="2" stroke-dasharray="6,6"/>`; break;
+ case 'asym': shapes = iconShape(55,75,38,shape,color)+iconShape(155,105,10,shape,color)+`<line x1="100" y1="15" x2="100" y2="135" stroke="#C9B48A" stroke-width="2" stroke-dasharray="6,6"/>`; break;
+ case 'curve': shapes = `<path d="M20 110 Q70 30 100 75 Q130 120 180 40" stroke="${color}" stroke-width="9" fill="none" stroke-linecap="round"/>`; break;
+ case 'straight': shapes = [40,100,160].map(x=>`<line x1="${x}" y1="20" x2="${x}" y2="130" stroke="${color}" stroke-width="9"/>`).join(''); break;
+ case 'zigzag': shapes = `<polyline points="20,120 60,40 100,120 140,40 180,120" stroke="${color}" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`; break;
+ case 'actual': shapes = iconShape(130,75,22,shape,color) + `<line x1="20" y1="60" x2="88" y2="60" stroke="#C9922E" stroke-width="5"/><line x1="20" y1="75" x2="96" y2="75" stroke="#C9922E" stroke-width="5"/><line x1="20" y1="90" x2="88" y2="90" stroke="#C9922E" stroke-width="5"/>`; break;
+ case 'implied': shapes = iconShape(85,75,22,shape,color) + `<path d="M115 75 Q150 65 178 75" stroke="#C9922E" stroke-width="5" fill="none" stroke-dasharray="7,7"/>`; break;
+ case 'static': shapes = iconShape(100,75,30,shape,color); break;
+ case 'regular': shapes = [35,80,125,170].map(x=>iconShape(x,75,16,shape,color)).join(''); break;
+ case 'alternating': shapes = iconShape(30,75,20,shape,color)+iconShape(75,75,10,shape,color)+iconShape(120,75,20,shape,color)+iconShape(165,75,10,shape,color); break;
+ case 'progressive': shapes = iconShape(30,105,8,shape,color)+iconShape(80,92,14,shape,color)+iconShape(130,78,20,shape,color)+iconShape(180,60,27,shape,color); break;
+ case 'unity_true': shapes = iconShape(60,55,18,shape,color)+iconShape(110,60,18,shape,color)+iconShape(90,100,18,shape,color)+iconShape(140,95,18,shape,color); break;
+ case 'unity_false': shapes = iconShape(45,45,16,'circle',ICON_PALETTE[variant%5])+iconShape(125,45,16,'square',ICON_PALETTE[(variant+1)%5])+iconShape(85,105,16,'triangle',ICON_PALETTE[(variant+2)%5])+iconShape(165,100,16,'square',ICON_PALETTE[(variant+3)%5]); break;
+ case 'contrast': bg='#2b1d12'; shapes = iconShape(100,75,34,'circle','#F3E6C8'); break;
+ case 'scale': shapes = iconShape(70,80,45,shape,color)+iconShape(155,110,8,shape,color)+iconShape(165,85,6,shape,color); break;
+ case 'placement': shapes = `<line x1="100" y1="10" x2="100" y2="140" stroke="#C9B48A" stroke-dasharray="4,4"/><line x1="10" y1="75" x2="190" y2="75" stroke="#C9B48A" stroke-dasharray="4,4"/>` + iconShape(100,75,24,shape,color); break;
+ case 'lines': shapes = `<line x1="10" y1="10" x2="100" y2="75" stroke="${color}" stroke-width="4"/><line x1="10" y1="140" x2="100" y2="75" stroke="${color}" stroke-width="4"/><line x1="190" y1="10" x2="100" y2="75" stroke="${color}" stroke-width="4"/><line x1="190" y1="140" x2="100" y2="75" stroke="${color}" stroke-width="4"/>` + iconShape(100,75,12,'circle','#C2432E'); break;
+ }
+ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150"><rect width="200" height="150" fill="${bg}"/>${shapes}</svg>`;
+ return 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
+}
+
 const ART = {
-  starry: WIKI+'Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=500',
-  lilies: WIKI+'Claude_Monet_-_Water_Lilies_-_Google_Art_Project.jpg?width=500',
-  wave: WIKI+'The_Great_Wave_off_Kanagawa.jpg?width=500',
-  sunflower: WIKI+'Vincent_van_Gogh_-_Sunflowers_(1888,_National_Gallery_London).jpg?width=500',
-  mona: WIKI+'Mona_Lisa.jpg?width=500',
-  scream: WIKI+'The_Scream.jpg?width=500',
-  gothic: WIKI+'Grant_Wood_-_American_Gothic_-_Google_Art_Project.jpg?width=500',
-  pearl: WIKI+'Girl_with_a_Pearl_Earring.jpg?width=500',
-  nightwatch: WIKI+'The_Night_Watch.jpg?width=500',
-  venus: WIKI+'La_nascita_di_Venere_(Botticelli).jpg?width=500',
-  kiss: WIKI+'Gustav_Klimt_016.jpg?width=500',
-  whistler: WIKI+'Whistlers_Mother_high_res.jpg?width=500',
-  impression: WIKI+'Monet_-_Impression,_Sunrise.jpg?width=500',
-  davinci: WIKI+'Da_Vinci_Vitruve_Luc_Viatour.jpg?width=500',
-  michelangelo: WIKI+'Michelangelo_-_Creation_of_Adam_(cropped).jpg?width=500',
-  raphael: WIKI+'Raphael_School_of_Athens.jpg?width=500',
-  monetdinner: WIKI+'Claude_Monet_-_Intérieur,_Après_dîner.jpg?width=500',
+ starry: WIKI+'Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=500',
+ lilies: WIKI+'Claude_Monet_-_Water_Lilies_-_Google_Art_Project.jpg?width=500',
+ wave: WIKI+'The_Great_Wave_off_Kanagawa.jpg?width=500',
+ sunflower: WIKI+'Vincent_van_Gogh_-_Sunflowers_(1888,_National_Gallery_London).jpg?width=500',
+ mona: WIKI+'Mona_Lisa.jpg?width=500',
+ scream: WIKI+'The_Scream.jpg?width=500',
+ gothic: WIKI+'Grant_Wood_-_American_Gothic_-_Google_Art_Project.jpg?width=500',
+ pearl: WIKI+'Girl_with_a_Pearl_Earring.jpg?width=500',
+ nightwatch: WIKI+'The_Night_Watch.jpg?width=500',
+ venus: WIKI+'La_nascita_di_Venere_(Botticelli).jpg?width=500',
+ kiss: WIKI+'Gustav_Klimt_016.jpg?width=500',
+ whistler: WIKI+'Whistlers_Mother_high_res.jpg?width=500',
+ impression: WIKI+'Monet_-_Impression,_Sunrise.jpg?width=500',
+ davinci: WIKI+'Da_Vinci_Vitruve_Luc_Viatour.jpg?width=500',
+ michelangelo: WIKI+'Michelangelo_-_Creation_of_Adam_(cropped).jpg?width=500',
+ raphael: WIKI+'Raphael_School_of_Athens.jpg?width=500',
+ monetdinner: WIKI+'Claude_Monet_-_Intérieur,_Après_dîner.jpg?width=500',
 };
 document.getElementById('coverGallery').innerHTML = [ART.mona, ART.starry, ART.wave, ART.pearl, ART.venus, ART.kiss]
-  .map(u=>`<img src="${u}" alt="artwork">`).join('');
+ .map(u=>`<img src="${u}" alt="artwork">`).join('');
 
 const ROOM_META = [
-  {key:'room1', num:1, name:'Unity', badge:'#A9702F'},
-  {key:'room2', num:2, name:'Balance', badge:'#2F4A7A'},
-  {key:'room3', num:3, name:'Emphasis', badge:'#8A2E3B'},
-  {key:'room4', num:4, name:'Movement', badge:'#2F7A6B'},
-  {key:'room5', num:5, name:'Contrast', badge:'#6B7A2F'},
-  {key:'room6', num:6, name:'Vocabulary', badge:'#A2632B'},
-  {key:'room7', num:7, name:'Movement (2)', badge:'#8A4B2A'},
-  {key:'room8', num:8, name:'Rhythm', badge:'#7A5230'},
-  {key:'room9', num:9, name:'Unity (True/False)', badge:'#5E2F16'},
-  {key:'room10', num:10, name:'Emphasis Technique', badge:'#C68F4F'},
+ {key:'room1', num:1, name:'Unity', badge:'#A9702F'},
+ {key:'room2', num:2, name:'Balance', badge:'#2F4A7A'},
+ {key:'room3', num:3, name:'Emphasis', badge:'#8A2E3B'},
+ {key:'room4', num:4, name:'Movement', badge:'#2F7A6B'},
+ {key:'room5', num:5, name:'Contrast', badge:'#6B7A2F'},
+ {key:'room6', num:6, name:'Vocabulary', badge:'#A2632B'},
+ {key:'room7', num:7, name:'Movement (2)', badge:'#8A4B2A'},
+ {key:'room8', num:8, name:'Rhythm', badge:'#7A5230'},
+ {key:'room10', num:9, name:'Emphasis Technique', badge:'#C68F4F'},
 ];
 const ROOMS = ROOM_META.map(r=>r.key);
 const MAX_SCORE = ROOMS.length;
 
 const CLUES = {
-  room1:'เบาะแสที่ 1: พบเศษกระดาษแข็งมีคราบสีพาสเทลติดอยู่ใกล้ที่เกิดเหตุ',
-  room2:'เบาะแสที่ 2: ยามเฝ้าประตูได้ยินเสียงร้องแผ่วๆ ก้องมาจากปีกตะวันตกตอนเที่ยงคืน',
-  room3:'เบาะแสที่ 3: มีภาพร่างลายเส้นสะพานไม้โค้งตกอยู่ในถังขยะ',
-  room4:'เบาะแสที่ 4: ท้องฟ้าที่วาดในสมุดร่างของผู้ต้องสงสัยเป็นสีส้มแดงแบบพระอาทิตย์ตกที่ผิดปกติ',
-  room5:'เบาะแสที่ 5: พบลายเซ็นตัวย่อ "E.M." จางๆ บนกรอบรูปเปล่า',
-  room6:'เบาะแสที่ 6: นักท่องเที่ยวเล่าว่าเห็นใบหน้าที่ดู "บิดเบี้ยวราวกับกำลังกรีดร้อง" ในภาพที่หายไป',
-  room7:'เบาะแสที่ 7: เอกสารในห้องเก็บของระบุว่าเป็นผลงานของศิลปินชาวนอร์เวย์',
-  room8:'เบาะแสที่ 8: มีตั๋วเครื่องบินไปเมืองออสโลซุกอยู่ใต้โต๊ะทำงานภารโรง',
-  room9:'เบาะแสที่ 9: ภาพสเก็ตช์ที่พบมีสองบุคคลเดินอยู่ไกลๆ บนสะพาน ขณะที่คนตรงหน้ากำลังยกมือกุมศีรษะ',
-  room10:'เบาะแสสุดท้าย: ปีค.ศ.บนใบเสร็จปลอมคือปี 1893 ทุกสิ่งชี้ไปที่ผลงานที่ถ่ายทอดความหวาดกลัวสุดขีดของมนุษย์...',
+ room1:'เบาะแสที่ 1: พบเศษกระดาษแข็งมีคราบสีพาสเทลติดอยู่ใกล้ที่เกิดเหตุ',
+ room2:'เบาะแสที่ 2: ยามเฝ้าประตูได้ยินเสียงร้องแผ่วๆ ก้องมาจากปีกตะวันตกตอนเที่ยงคืน',
+ room3:'เบาะแสที่ 3: มีภาพร่างลายเส้นสะพานไม้โค้งตกอยู่ในถังขยะ',
+ room4:'เบาะแสที่ 4: ท้องฟ้าที่วาดในสมุดร่างของผู้ต้องสงสัยเป็นสีส้มแดงแบบพระอาทิตย์ตกที่ผิดปกติ',
+ room5:'เบาะแสที่ 5: พบลายเซ็นตัวย่อ "E.M." จางๆ บนกรอบรูปเปล่า',
+ room6:'เบาะแสที่ 6: นักท่องเที่ยวเล่าว่าเห็นใบหน้าที่ดู "บิดเบี้ยวราวกับกำลังกรีดร้อง" ในภาพที่หายไป',
+ room7:'เบาะแสที่ 7: เอกสารในห้องเก็บของระบุว่าเป็นผลงานของศิลปินชาวนอร์เวย์',
+ room8:'เบาะแสที่ 8: มีตั๋วเครื่องบินไปเมืองออสโลซุกอยู่ใต้โต๊ะทำงานภารโรง',
+ room10:'เบาะแสสุดท้าย: ภาพสเก็ตช์ที่พบมีคนกุมศีรษะบนสะพาน และปีค.ศ.บนใบเสร็จปลอมคือปี 1893 ทุกสิ่งชี้ไปที่ผลงานที่ถ่ายทอดความหวาดกลัวสุดขีดของมนุษย์...',
 };
-const GUESS_ANSWERS = ['the scream','scream','เดอะสกรีม','เดอะ สกรีม','กรีดร้อง'];
+
 
 let currentIndex = 0, viewIndex = 0, score = 0;
 let completed = {}, collectedClues = [], attemptedWrong = {}, keysEarned = {};
 
 function goToScreen(id){ document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active')); document.getElementById(id).classList.add('active'); }
 function doorTransition(callback, openDelay=250, openDuration=700){
-  const door = document.getElementById('doorOverlay');
-  door.classList.remove('hidden','opening'); void door.offsetWidth;
-  setTimeout(()=>{ callback(); door.classList.add('opening'); setTimeout(()=>{ door.classList.add('hidden'); door.classList.remove('opening'); }, openDuration); }, openDelay);
+ const door = document.getElementById('doorOverlay');
+ door.classList.remove('hidden','opening'); void door.offsetWidth;
+ setTimeout(()=>{ callback(); door.classList.add('opening'); setTimeout(()=>{ door.classList.add('hidden'); door.classList.remove('opening'); }, openDuration); }, openDelay);
 }
 function showRoomAt(i){
-  viewIndex = i; goToScreen('screen-'+ROOMS[i]); renderTopbar(); stampRoccoBubbles(); initRoom(ROOMS[i]); renderFooterNav();
+ viewIndex = i; goToScreen('screen-'+ROOMS[i]); renderTopbar(); stampRoccoBubbles(); initRoom(ROOMS[i]); renderFooterNav();
 }
 function navigateTo(i){ doorTransition(()=> showRoomAt(i), 150, 600); }
 
 function renderTopbar(){
-  document.querySelectorAll('.dots').forEach(dotsEl=>{
-    dotsEl.innerHTML='';
-    ROOM_META.forEach((m,i)=>{
-      const btn = document.createElement('button');
-      const locked = i > currentIndex;
-      btn.className = 'dot' + (completed[m.key] ? ' done' : '') + (i===viewIndex ? ' active' : '') + (locked ? ' locked' : '');
-      btn.textContent = completed[m.key] ? '✔' : m.num;
-      btn.disabled = locked;
-      btn.onclick = ()=>{ if(!locked && i!==viewIndex) navigateTo(i); };
-      dotsEl.appendChild(btn);
-    });
-  });
-  document.querySelectorAll('.topbar-score').forEach(el=> el.textContent = `⭐ ${score}/${MAX_SCORE}`);
-  const keyCount = Object.values(keysEarned).filter(Boolean).length;
-  document.querySelectorAll('.topbar-keys').forEach(el=> el.textContent = `🔑 ${keyCount}/${MAX_SCORE}`);
-  document.querySelectorAll('.evidence-thumb img').forEach(img=>{
-    const blur = Math.max(0, (MAX_SCORE - currentIndex) * 1.7);
-    img.style.filter = `blur(${blur}px) grayscale(${blur>0?45:0}%)`;
-  });
+ document.querySelectorAll('.dots').forEach(dotsEl=>{
+ dotsEl.innerHTML='';
+ ROOM_META.forEach((m,i)=>{
+ const btn = document.createElement('button');
+ const locked = i > currentIndex;
+ btn.className = 'dot' + (completed[m.key] ? ' done' : '') + (i===viewIndex ? ' active' : '') + (locked ? ' locked' : '');
+ btn.textContent = completed[m.key] ? '' : m.num;
+ btn.disabled = locked;
+ btn.onclick = ()=>{ if(!locked && i!==viewIndex) navigateTo(i); };
+ dotsEl.appendChild(btn);
+ });
+ });
+ document.querySelectorAll('.topbar-score').forEach(el=> el.textContent = `⭐ ${score}/${MAX_SCORE}`);
+ const keyCount = Object.values(keysEarned).filter(Boolean).length;
+ document.querySelectorAll('.topbar-keys').forEach(el=> el.textContent = `🗝️ ${keyCount}/${MAX_SCORE}`);
+}
+function roomHasInternalPrev(){
+ const roomKey = ROOMS[viewIndex];
+ if(roomKey==='room3') return emphasisState.index > 0;
+ if(QUIZ_OPTION_KEY[roomKey] && quizState[roomKey]) return quizState[roomKey].index > 0;
+ return false;
+}
+function goBackWithinRoomOrPrevious(){
+ const roomKey = ROOMS[viewIndex];
+ if(roomKey==='room3' && emphasisState.index > 0){ emphasisState.index--; renderEmphasisRound(); renderFooterNav(); return; }
+ if(QUIZ_OPTION_KEY[roomKey] && quizState[roomKey] && quizState[roomKey].index > 0){ quizState[roomKey].index--; renderQuiz(roomKey); renderFooterNav(); return; }
+ navigateTo(viewIndex-1);
 }
 function renderFooterNav(){
-  document.querySelectorAll('.nav-back').forEach(b=>{ b.style.visibility = viewIndex>0 ? 'visible' : 'hidden'; b.onclick = ()=> navigateTo(viewIndex-1); });
-  document.querySelectorAll('.nav-current').forEach(b=>{ b.style.display = (viewIndex !== currentIndex) ? 'inline-block' : 'none'; b.onclick = ()=> navigateTo(currentIndex); });
-  document.querySelectorAll('.nav-next').forEach(b=>{ b.style.visibility = (viewIndex < currentIndex) ? 'visible' : 'hidden'; b.onclick = ()=> navigateTo(viewIndex+1); });
+ document.querySelectorAll('.nav-back').forEach(b=>{ b.style.visibility = (viewIndex>0 || roomHasInternalPrev()) ? 'visible' : 'hidden'; b.onclick = ()=> goBackWithinRoomOrPrevious(); });
+ document.querySelectorAll('.nav-current').forEach(b=>{ b.style.display = (viewIndex !== currentIndex) ? 'inline-block' : 'none'; b.onclick = ()=> navigateTo(currentIndex); });
+ document.querySelectorAll('.nav-next').forEach(b=>{ b.style.visibility = (viewIndex < currentIndex) ? 'visible' : 'hidden'; b.onclick = ()=> navigateTo(viewIndex+1); });
 }
 function markWrong(roomKey){ attemptedWrong[roomKey] = true; }
 function completeRoom(key){
-  if(completed[key]) return false;
-  completed[key] = true; score += 1; collectedClues.push(CLUES[key]); keysEarned[key] = !attemptedWrong[key];
-  return true;
+ if(completed[key]) return false;
+ completed[key] = true; score += 1; collectedClues.push(CLUES[key]); keysEarned[key] = !attemptedWrong[key];
+ return true;
 }
 function celebrateThenAdvance(roomKey){
-  const isFrontier = (viewIndex === currentIndex);
-  const wasCompleted = completed[roomKey];
-  const firstTime = completeRoom(roomKey);
-  renderTopbar();
-  const cel = document.getElementById('celebrate');
-  const titleEl = document.getElementById('celebrateTitle'), clueEl = document.getElementById('celebrateClue');
-  const keyEl = document.getElementById('celebrateKey'), timerText = document.getElementById('celebrateTimerText'), timerBar = document.getElementById('celebrateTimerBar');
-  if(firstTime){
-    titleEl.textContent = 'ไขคดีสำเร็จ!'; clueEl.textContent = CLUES[roomKey];
-    playClueSound();
-    keyEl.textContent = keysEarned[roomKey] ? '🔑 ได้รับกุญแจพิเศษ! (ตอบถูกตั้งแต่ครั้งแรก)' : '⚪ ไม่ได้กุญแจพิเศษรอบนี้ (เคยตอบผิดมาก่อน)';
-    keyEl.style.color = keysEarned[roomKey] ? 'var(--good)' : '#8a6f52';
-    cel.classList.add('show');
-    let remaining = 15;
-    timerText.textContent = `อ่านเบาะแสอีก ${remaining} วินาที...`;
-    timerBar.style.transition='none'; timerBar.style.width='100%';
-    requestAnimationFrame(()=>{ timerBar.style.transition='width 1s linear'; timerBar.style.width='0%'; });
-    const iv = setInterval(()=>{
-      remaining--;
-      if(remaining<=0){
-        clearInterval(iv); cel.classList.remove('show');
-        if(isFrontier){
-          currentIndex++;
-          if(currentIndex >= ROOMS.length){
-            document.getElementById('guessInput').value=''; document.getElementById('fb-guess').innerHTML='';
-            const gChar = CHARACTERS.find(c=>c.id===selectedCharacter) || CHARACTERS[2];
-            document.getElementById('roccoHeroGuess').innerHTML = gChar.svg(110, customization);
-            doorTransition(()=> goToScreen('screen-guess'), 200, 700);
-          } else { navigateTo(currentIndex); }
-        } else { renderTopbar(); }
-      } else { timerText.textContent = `อ่านเบาะแสอีก ${remaining} วินาที...`; }
-    }, 1000);
-  } else {
-    titleEl.textContent = 'ตอบถูกต้อง!'; clueEl.textContent = wasCompleted ? 'คุณไขห้องนี้ไปแล้วก่อนหน้านี้' : '';
-    keyEl.textContent=''; timerText.textContent=''; timerBar.style.width='0%';
-    cel.classList.add('show');
-    setTimeout(()=>{ cel.classList.remove('show'); renderTopbar(); }, 900);
-  }
+ const isFrontier = (viewIndex === currentIndex);
+ const wasCompleted = completed[roomKey];
+ const firstTime = completeRoom(roomKey);
+ renderTopbar();
+ const cel = document.getElementById('celebrate');
+ const titleEl = document.getElementById('celebrateTitle'), clueEl = document.getElementById('celebrateClue');
+ const keyEl = document.getElementById('celebrateKey'), timerText = document.getElementById('celebrateTimerText'), timerBar = document.getElementById('celebrateTimerBar');
+ if(firstTime){
+ titleEl.textContent = 'ไขคดีสำเร็จ! 🎉'; clueEl.textContent = CLUES[roomKey];
+ playClueSound();
+ keyEl.textContent = keysEarned[roomKey] ? '🗝️ ได้รับกุญแจพิเศษ! (ตอบถูกตั้งแต่ครั้งแรก)' : '❌ ไม่ได้กุญแจพิเศษรอบนี้ (เคยตอบผิดมาก่อน)';
+ keyEl.style.color = keysEarned[roomKey] ? 'var(--good)' : '#8a6f52';
+ cel.classList.add('show');
+ let remaining = 10;
+ timerText.textContent = `⏳ อ่านเบาะแสอีก ${remaining} วินาที...`;
+ timerBar.style.transition='none'; timerBar.style.width='100%';
+ requestAnimationFrame(()=>{ timerBar.style.transition='width 1s linear'; timerBar.style.width='0%'; });
+ const iv = setInterval(()=>{
+ remaining--;
+ if(remaining<=0){
+ clearInterval(iv); cel.classList.remove('show');
+ if(isFrontier){
+ currentIndex++;
+ if(currentIndex >= ROOMS.length){
+ document.getElementById('fb-guess').innerHTML=''; renderGuessOptions();
+ const gChar = CHARACTERS.find(c=>c.id===selectedCharacter) || CHARACTERS[2];
+ document.getElementById('roccoHeroGuess').innerHTML = gChar.svg(110, customization);
+ doorTransition(()=> goToScreen('screen-guess'), 200, 700);
+ } else { navigateTo(currentIndex); }
+ } else { renderTopbar(); }
+ } else { timerText.textContent = `⏳ อ่านเบาะแสอีก ${remaining} วินาที...`; }
+ }, 1000);
+ } else {
+ titleEl.textContent = 'ตอบถูกต้อง! 🎉'; clueEl.textContent = wasCompleted ? 'คุณไขห้องนี้ไปแล้วก่อนหน้านี้' : '';
+ keyEl.textContent=''; timerText.textContent=''; timerBar.style.width='0%';
+ cel.classList.add('show');
+ setTimeout(()=>{ cel.classList.remove('show'); renderTopbar(); }, 900);
+ }
 }
 
 function roomShell(meta, bodyHtml){
-  return `
-  <div class="screen" id="screen-${meta.key}">
-    <div class="topbar">
-      <div class="dots"></div>
-      <div class="evidence-wrap"><div class="evidence-thumb"><img src="${ART.scream}" alt="หลักฐาน"></div><div class="evidence-label">หลักฐาน<br>ภาพที่หาย</div></div>
-      <div class="stat-pills"><div class="topbar-score">⭐ 0/10</div><div class="topbar-keys">🔑 0/10</div></div>
-    </div>
-    <div class="room-header">
-      <div class="room-badge" style="background:${meta.badge}">${meta.num}</div>
-      <div><div class="room-title">${meta.title}</div><div class="room-sub">${meta.sub}</div></div>
-    </div>
-    ${bodyHtml}
-    <div class="rocco-row"><div class="rocco-avatar-sm char-idle"></div><div class="bubble">${meta.roccoText}</div></div>
-    <div class="feedback" id="fb-${meta.key}"></div>
-    <div class="footer-actions">
-      <button class="btn ghost btn-sm nav-back">◀ ย้อนกลับ</button>
-      <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
-        <button class="btn secondary btn-sm nav-current">🔎 ห้องปัจจุบัน</button>
-        <button class="btn ghost btn-sm nav-next">ต่อไป ▶</button>
-        ${meta.footerExtra||''}
-      </div>
-    </div>
-  </div>`;
+ return `
+ <div class="screen" id="screen-${meta.key}">
+ <div class="topbar">
+ <div class="dots"></div>
+ <div class="stat-pills"><div class="topbar-score">⭐ 0/9</div><div class="topbar-keys">🗝️ 0/9</div></div>
+ </div>
+ <div class="room-header">
+ <div class="room-badge" style="background:${meta.badge}">${meta.num}</div>
+ <div><div class="room-title">${meta.title}</div><div class="room-sub">${meta.sub}</div></div>
+ </div>
+
+ <div class="room-intro-gate" id="gate-${meta.key}">
+ <div class="rules-card">
+ <p class="rules-title">📜 กติกาและความรู้ก่อนเริ่ม</p>
+ <p class="rules-text">${meta.rulesText}</p>
+ <button class="btn btn-sm" onclick="startRoom('${meta.key}')">▶ เริ่มเล่นด่านนี้</button>
+ </div>
+ </div>
+
+ <div class="room-body-wrap" id="bodywrap-${meta.key}" style="display:none;">
+ ${bodyHtml}
+ <div class="rocco-row"><div class="rocco-avatar-sm char-idle"></div><div class="bubble">${meta.roccoText}</div></div>
+ <div class="feedback" id="fb-${meta.key}"></div>
+ </div>
+
+ <div class="footer-actions">
+ <button class="btn ghost btn-sm nav-back">◀ ย้อนกลับ</button>
+ <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+ <button class="btn secondary btn-sm nav-current">📍 ห้องปัจจุบัน</button>
+ <button class="btn ghost btn-sm nav-next">ต่อไป ▶</button>
+ <span id="submitwrap-${meta.key}" style="display:none;">${meta.footerExtra||''}</span>
+ </div>
+ </div>
+ </div>`;
 }
 
 const roomTitles = {
-  room1:{title:'ห้องรวมพลัง UNITY', sub:'จัดภาพทั้ง 7 ชิ้นเข้าหมวดให้ถูกต้อง', roccoText:'Unity คือความรู้สึกกลมกลืนเป็นหนึ่งเดียวในภาพ เลือกภาพแล้วกดหมวดที่คิดว่าใช่นะครับ!'},
-  room2:{title:'ห้องชั่งน้ำหนัก BALANCE', sub:'ตอบให้ครบ 5 ข้อ', roccoText:'ลองสังเกตน้ำหนักของสีและรูปทรงสองฝั่งของแต่ละภาพดูนะครับ!'},
-  room3:{title:'คดีจุดต้องสงสัย EMPHASIS', sub:'ตอบให้ครบ 3 ข้อ', roccoText:'จุดเด่นคือจุดที่ดึงสายตาเราไปดูก่อนใคร ลองคลิกจุดที่คิดว่าใช่เลยครับ!'},
-  room4:{title:'ห้องภาพมีชีวิต MOVEMENT', sub:'ตอบให้ครบ 5 ข้อ', roccoText:'ภาพที่ดีจะพาสายตาเราเดินทางไปทั่วภาพครับ ลองดูเส้นนำสายตาสิ!'},
-  room5:{title:'ห้องเงาสะท้อน CONTRAST', sub:'จับคู่ให้ครบ 5 คู่', roccoText:'ความแตกต่างทำให้ภาพน่าสนใจ! ลองจับคู่สว่าง-มืด หรือใหญ่-เล็กดูครับ'},
-  room6:{title:'ห้องคำศัพท์ลับ', sub:'เติมตัวอักษรที่หายไปให้ครบ 3 คำ ภายใน 25 วินาที', roccoText:'รอบนี้ต้องเติมตัวอักษรภาษาอังกฤษที่หายไปให้ถูกต้องภายใน 25 วินาทีเท่านั้น ถ้าทำทันจะได้กุญแจพิเศษครับ เร็วเข้า!'},
-  room7:{title:'ห้องภาพเคลื่อนไหว MOVEMENT', sub:'ตอบให้ครบ 5 ข้อ', roccoText:'รอบนี้ลองสังเกตว่าภาพนี้เคลื่อนไหวจริง เคลื่อนไหวโดยนัย หรือหยุดนิ่งครับ!'},
-  room8:{title:'ห้องจังหวะลีลา RHYTHM', sub:'ตอบให้ครบ 5 ข้อ', roccoText:'Rhythm คือการซ้ำอย่างมีจังหวะ ลองดูว่าภาพนี้ใช้จังหวะแบบไหนครับ!'},
-  room9:{title:'ห้องทบทวน UNITY (จริง/เท็จ)', sub:'ตอบให้ครบ 5 ข้อ', roccoText:'รอบนี้ตอบแค่ จริง หรือ เท็จ ว่าภาพนั้นมีเอกภาพหรือไม่ครับ!'},
-  room10:{title:'ห้องเทคนิคจุดเด่น EMPHASIS', sub:'ตอบให้ครบ 5 ข้อ', roccoText:'รอบนี้ลองสังเกตว่าศิลปินใช้ "เทคนิค" อะไรสร้างจุดเด่นในแต่ละภาพครับ!'},
+ room1:{title:'ห้องรวมพลัง UNITY', sub:'จัดภาพทั้ง 7 ชิ้นเข้าหมวดให้ถูกต้อง',
+ roccoText:'Unity คือความรู้สึกกลมกลืนเป็นหนึ่งเดียวในภาพ เลือกภาพแล้วกดหมวดที่คิดว่าใช่นะครับ!',
+ rulesText:'Unity (เอกภาพ) คือความรู้สึกที่ทุกองค์ประกอบในภาพดูกลมกลืนเป็นหนึ่งเดียวกัน เช่น สีหรือรูปทรงที่ซ้ำกันทั่วภาพ<br><b>กติกา:</b> คลิกเลือกภาพ แล้วกดปุ่ม "มีเอกภาพ" หรือ "ยังไม่มีเอกภาพ" ให้ครบทั้ง 7 ภาพ แล้วกดส่งคำตอบ'},
+ room2:{title:'ห้องชั่งน้ำหนัก BALANCE', sub:'ตอบให้ครบ 4 ข้อ',
+ roccoText:'ลองสังเกตน้ำหนักของรูปทรงสองฝั่งของแต่ละภาพดูนะครับ!',
+ rulesText:'Balance (สมดุล) คือการจัดวางน้ำหนักของสี รูปทรง หรือพื้นที่ในภาพให้รู้สึกมั่นคง ไม่เอียงไปด้านใดด้านหนึ่งมากเกินไป<br><b>กติกา:</b> ดูภาพแล้วเลือกว่า "สมดุล" หรือ "ไม่สมดุล" ให้ถูกต้องครบ 4 ข้อ'},
+ room3:{title:'คดีจุดต้องสงสัย EMPHASIS', sub:'ตอบให้ครบ 3 ข้อ',
+ roccoText:'จุดเด่นคือจุดที่ดึงสายตาเราไปดูก่อนใคร ลองคลิกจุดที่คิดว่าใช่เลยครับ!',
+ rulesText:'Emphasis (จุดเด่น) คือจุดในภาพที่ดึงดูดสายตาให้มองก่อนสิ่งอื่น มักเกิดจากสี แสง หรือตำแหน่งที่พิเศษ<br><b>กติกา:</b> คลิกจุดที่คิดว่าเป็นจุดเด่นที่สุดในแต่ละภาพ ให้ถูกต้องครบ 3 ข้อ'},
+ room4:{title:'ห้องภาพมีชีวิต MOVEMENT', sub:'ตอบให้ครบ 5 ข้อ',
+ roccoText:'ภาพที่ดีจะพาสายตาเราเดินทางไปทั่วภาพครับ ลองดูเส้นนำสายตาสิ!',
+ rulesText:'Movement (การเคลื่อนไหว) คือเส้นหรือรูปทรงที่พาสายตาเราเดินทางไปทั่วภาพ อาจเป็นเส้นโค้ง เส้นตรง หรือซิกแซก<br><b>กติกา:</b> เลือกลักษณะเส้นนำสายตาของแต่ละภาพให้ถูกต้องครบ 5 ข้อ'},
+ room5:{title:'ห้องเงาสะท้อน CONTRAST', sub:'จับคู่ให้ครบ 5 คู่',
+ roccoText:'ความแตกต่างทำให้ภาพน่าสนใจ! ลองจับคู่สว่าง-มืด หรือใหญ่-เล็กดูครับ',
+ rulesText:'Contrast (ความแตกต่าง) คือการนำสิ่งที่ตรงข้ามกันมาวางเทียบกัน เช่น สว่าง-มืด หรือใหญ่-เล็ก เพื่อสร้างความน่าสนใจ<br><b>กติกา:</b> คลิกจับคู่ข้อความที่มาจากภาพเดียวกันและตรงข้ามกันให้ครบ 5 คู่'},
+ room6:{title:'ห้องคำศัพท์ลับ', sub:'เติมตัวอักษรที่หายไปให้ครบ 3 คำ ภายใน 25 วินาที',
+ roccoText:'รอบนี้ต้องเติมตัวอักษรภาษาอังกฤษที่หายไปให้ถูกต้องภายใน 25 วินาทีเท่านั้น ถ้าทำทันจะได้กุญแจพิเศษครับ เร็วเข้า!',
+ rulesText:'ทบทวนคำศัพท์ภาษาอังกฤษของหลักการจัดองค์ประกอบศิลป์ที่เราเรียนมา<br><b>กติกา:</b> เมื่อกดเริ่ม จะมีเวลา 25 วินาทีให้เติมตัวอักษรที่หายไปให้ครบทั้ง 3 คำ หากทำถูกทันเวลาจะได้รับกุญแจพิเศษ แต่ถ้าหมดเวลาจะต้องเริ่มกรอกใหม่ทั้งหมด'},
+ room7:{title:'ห้องภาพเคลื่อนไหว MOVEMENT', sub:'ตอบให้ครบ 5 ข้อ',
+ roccoText:'รอบนี้ลองสังเกตว่าภาพนี้ดูเคลื่อนไหว หรือหยุดนิ่งครับ!',
+ rulesText:'ภาพสามารถให้ความรู้สึกเคลื่อนไหวได้แม้จะเป็นภาพนิ่ง เช่น เส้นโค้งหรือคลื่นที่ทำให้รู้สึกถึงการเคลื่อนที่ ส่วนภาพที่ไม่มีสัญญาณเช่นนั้นจะให้ความรู้สึกนิ่ง<br><b>กติกา:</b> เลือกว่าแต่ละภาพ "เคลื่อนไหว" หรือ "นิ่ง" ให้ถูกต้องครบ 5 ข้อ'},
+ room8:{title:'ห้องจังหวะลีลา RHYTHM', sub:'ตอบให้ครบ 3 ข้อ',
+ roccoText:'รูปนี้มีจังหวะแบบไหนเอ่ย? ลองดูว่ารูปทรงซ้ำกันแบบไหนครับ!',
+ rulesText:'Rhythm (จังหวะ) คือการซ้ำขององค์ประกอบอย่างมีแบบแผน อาจเป็นจังหวะสม่ำเสมอ สลับ หรือเพิ่มขึ้นเรื่อยๆ<br><b>กติกา:</b> ดูรูปทรงในแต่ละภาพแล้วตอบว่า "รูปนี้มีจังหวะแบบไหน" ให้ถูกต้องครบ 3 ข้อ'},
+ room10:{title:'ห้องเทคนิคจุดเด่น EMPHASIS', sub:'ตอบให้ครบ 5 ข้อ',
+ roccoText:'รอบนี้ลองสังเกตว่าศิลปินใช้ "เทคนิค" อะไรสร้างจุดเด่นในแต่ละภาพครับ!',
+ rulesText:'ศิลปินสร้างจุดเด่นได้หลายวิธี เช่น สีตัดกัน (Contrast) ขนาดใหญ่ผิดปกติ (Scale) หรือวางไว้กึ่งกลาง (Placement)<br><b>กติกา:</b> เลือกเทคนิคที่ศิลปินใช้สร้างจุดเด่นในแต่ละภาพให้ถูกต้องครบ 5 ข้อ'},
 };
 
 let roomsHtml = '';
 ROOM_META.forEach(m=>{
-  const meta = Object.assign({key:m.key, num:m.num, badge:m.badge}, roomTitles[m.key]);
-  let body = '';
-  if(m.key==='room1'){
-    body = `<div class="grid" id="unityGrid"></div>
-    <div class="choice-row">
-      <div class="choice-btn" onclick="unitySetBin(true)">✅ มีเอกภาพ (Unity)</div>
-      <div class="choice-btn" onclick="unitySetBin(false)">❌ ยังไม่มีเอกภาพ</div>
-    </div>`;
-  } else if(m.key==='room5'){
-    body = `<div class="match-grid" id="contrastGrid"></div><p class="hint" id="contrastHint">จับคู่ให้ครบ 5 คู่</p>`;
-  } else {
-    body = `<div id="quizBody-${m.key}"></div>`;
-  }
-  const submitBtns = {
-    room1:`<button class="btn btn-sm" onclick="checkUnity()">ส่งคำตอบ</button>`,
-    room2:`<button class="btn btn-sm" onclick="checkQuiz('room2')">ส่งคำตอบ</button>`,
-    room4:`<button class="btn btn-sm" onclick="checkQuiz('room4')">ส่งคำตอบ</button>`,
-    room6:`<button class="btn btn-sm" onclick="checkSpelling()">ส่งคำตอบ</button>`,
-    room7:`<button class="btn btn-sm" onclick="checkQuiz('room7')">ส่งคำตอบ</button>`,
-    room8:`<button class="btn btn-sm" onclick="checkQuiz('room8')">ส่งคำตอบ</button>`,
-    room9:`<button class="btn btn-sm" onclick="checkQuiz('room9')">ส่งคำตอบ</button>`,
-    room10:`<button class="btn btn-sm" onclick="checkQuiz('room10')">ส่งคำตอบ</button>`,
-  };
-  meta.footerExtra = submitBtns[m.key] || '';
-  roomsHtml += roomShell(meta, body);
+ const meta = Object.assign({key:m.key, num:m.num, badge:m.badge}, roomTitles[m.key]);
+ let body = '';
+ if(m.key==='room1'){
+ body = `<div class="grid" id="unityGrid"></div>
+ <div class="choice-row">
+ <div class="choice-btn" onclick="unitySetBin(true)">✔️ มีเอกภาพ (Unity)</div>
+ <div class="choice-btn" onclick="unitySetBin(false)">❌ ยังไม่มีเอกภาพ</div>
+ </div>`;
+ } else if(m.key==='room5'){
+ body = `<div class="match-grid" id="contrastGrid"></div><p class="hint" id="contrastHint">จับคู่ให้ครบ 5 คู่</p>`;
+ } else {
+ body = `<div id="quizBody-${m.key}"></div>`;
+ }
+ const submitBtns = {
+ room1:`<button class="btn btn-sm" onclick="checkUnity()">ส่งคำตอบ ✔️</button>`,
+ room2:`<button class="btn btn-sm" onclick="checkQuiz('room2')">ส่งคำตอบ ✔️</button>`,
+ room4:`<button class="btn btn-sm" onclick="checkQuiz('room4')">ส่งคำตอบ ✔️</button>`,
+ room6:`<button class="btn btn-sm" onclick="checkSpelling()">ส่งคำตอบ ✔️</button>`,
+ room7:`<button class="btn btn-sm" onclick="checkQuiz('room7')">ส่งคำตอบ ✔️</button>`,
+ room8:`<button class="btn btn-sm" onclick="checkQuiz('room8')">ส่งคำตอบ ✔️</button>`,
+ room9:`<button class="btn btn-sm" onclick="checkQuiz('room9')">ส่งคำตอบ ✔️</button>`, /* unused, room9 removed */
+ room10:`<button class="btn btn-sm" onclick="checkQuiz('room10')">ส่งคำตอบ ✔️</button>`,
+ };
+ meta.footerExtra = submitBtns[m.key] || '';
+ roomsHtml += roomShell(meta, body);
 });
 document.getElementById('roomsContainer').innerHTML = roomsHtml;
 
-const initFlags = {};
+const ROOM_INIT_FN = {
+ room1: ()=>initUnity(),
+ room2: ()=>initQuizRoom('room2'),
+ room3: ()=>initEmphasisRoom(),
+ room4: ()=>initQuizRoom('room4'),
+ room5: ()=>initContrast(),
+ room6: ()=>startSpellingTimer(),
+ room7: ()=>initQuizRoom('room7'),
+ room8: ()=>initQuizRoom('room8'),
+ room10: ()=>initQuizRoom('room10'),
+};
+let roomStarted = {};
 function initRoom(room){
-  if(room==='room1' && !initFlags.r1){ initUnity(); initFlags.r1=true; }
-  if(room==='room2' && !initFlags.r2){ initQuizRoom('room2'); initFlags.r2=true; }
-  if(room==='room3' && !initFlags.r3){ initEmphasisRoom(); initFlags.r3=true; }
-  if(room==='room4' && !initFlags.r4){ initQuizRoom('room4'); initFlags.r4=true; }
-  if(room==='room5' && !initFlags.r5){ initContrast(); initFlags.r5=true; }
-  if(room==='room6' && !initFlags.r6){ initSpelling(); initFlags.r6=true; }
-  if(room==='room7' && !initFlags.r7){ initQuizRoom('room7'); initFlags.r7=true; }
-  if(room==='room8' && !initFlags.r8){ initQuizRoom('room8'); initFlags.r8=true; }
-  if(room==='room9' && !initFlags.r9){ initQuizRoom('room9'); initFlags.r9=true; }
-  if(room==='room10' && !initFlags.r10){ initQuizRoom('room10'); initFlags.r10=true; }
+ if(roomStarted[room]) return; /* content already built and persists in the DOM */
+}
+function startRoom(room){
+ if(roomStarted[room]) return;
+ roomStarted[room] = true;
+ document.getElementById('gate-'+room).style.display = 'none';
+ document.getElementById('bodywrap-'+room).style.display = 'block';
+ document.getElementById('submitwrap-'+room).style.display = 'inline-block';
+ if(ROOM_INIT_FN[room]) ROOM_INIT_FN[room]();
 }
 
 /* ---------------- ROOM 1: UNITY (7 items) ---------------- */
 const unityData = [
-  {id:'a', label:'Starry Night – Van Gogh', url:ART.starry, unity:true},
-  {id:'b', label:'Water Lilies – Monet', url:ART.lilies, unity:true},
-  {id:'c', label:'The Great Wave – Hokusai', url:ART.wave, unity:true},
-  {id:'d', label:'Sunflowers – Van Gogh', url:ART.sunflower, unity:true},
-  {id:'e', label:'Mona Lisa – da Vinci', url:ART.mona, unity:false},
-  {id:'f', label:'American Gothic – Wood', url:ART.gothic, unity:false},
-  {id:'g', label:'Girl with a Pearl Earring – Vermeer', url:ART.pearl, unity:false},
+ {id:'a', label:'ภาพตัวอย่าง A (รูปทรงเดียวกันซ้ำกัน)', url:iconSVG('unity_true',0), unity:true},
+ {id:'b', label:'ภาพตัวอย่าง B (สีและรูปทรงเดียวกันซ้ำกัน)', url:iconSVG('unity_true',1), unity:true},
+ {id:'c', label:'ภาพตัวอย่าง C (รูปทรงเดียวกันเรียงกัน)', url:iconSVG('unity_true',2), unity:true},
+ {id:'d', label:'ภาพตัวอย่าง D (แบบเดียวกันซ้ำทั่วภาพ)', url:iconSVG('unity_true',3), unity:true},
+ {id:'e', label:'ภาพตัวอย่าง E (รูปทรงและสีหลากหลายไม่เข้าชุด)', url:iconSVG('unity_false',0), unity:false},
+ {id:'f', label:'ภาพตัวอย่าง F (รูปทรงต่างกันกระจัดกระจาย)', url:iconSVG('unity_false',1), unity:false},
+ {id:'g', label:'ภาพตัวอย่าง G (สีและรูปทรงไม่สัมพันธ์กัน)', url:iconSVG('unity_false',2), unity:false},
 ];
 let unitySelectedCard = null, unityAnswers = {};
 function initUnity(){
-  const grid = document.getElementById('unityGrid'); grid.innerHTML='';
-  unityData.forEach(p=>{
-    const card = document.createElement('div'); card.className='art-card'; card.id='unity-'+p.id;
-    card.innerHTML = `<img src="${p.url}" alt="${p.label}" loading="lazy"><div class="label">${p.label}</div>`;
-    card.onclick = ()=>selectUnityCard(p.id, card);
-    grid.appendChild(card);
-  });
+ const grid = document.getElementById('unityGrid'); grid.innerHTML='';
+ unityData.forEach(p=>{
+ const card = document.createElement('div'); card.className='art-card'; card.id='unity-'+p.id;
+ card.innerHTML = `<img src="${p.url}" alt="${p.label}" loading="lazy"><div class="label">${p.label}</div>`;
+ card.onclick = ()=>selectUnityCard(p.id, card);
+ grid.appendChild(card);
+ });
 }
 function selectUnityCard(id, el){ document.querySelectorAll('#unityGrid .art-card').forEach(c=>c.classList.remove('selected')); el.classList.add('selected'); unitySelectedCard=id; }
 function unitySetBin(val){ if(!unitySelectedCard) return; unityAnswers[unitySelectedCard]=val; const el=document.getElementById('unity-'+unitySelectedCard); el.style.opacity='0.55'; el.classList.remove('selected'); unitySelectedCard=null; }
 function checkUnity(){
-  const fb = document.getElementById('fb-room1');
-  if(Object.keys(unityAnswers).length < unityData.length){ fb.className='feedback bad'; fb.innerHTML='กรุณาจัดหมวดให้ครบทุกภาพก่อนส่งคำตอบครับ'; return; }
-  if(unityData.every(p => unityAnswers[p.id] === p.unity)){ fb.className='feedback ok'; fb.innerHTML='ถูกต้องครับ! เก่งมาก'; celebrateThenAdvance('room1'); }
-  else { markWrong('room1'); fb.className='feedback bad'; fb.innerHTML='ยังไม่ถูกทั้งหมดนะครับ '+retryButton('resetUnity'); }
+ const fb = document.getElementById('fb-room1');
+ if(Object.keys(unityAnswers).length < unityData.length){ fb.className='feedback bad'; fb.innerHTML='กรุณาจัดหมวดให้ครบทุกภาพก่อนส่งคำตอบครับ'; return; }
+ if(unityData.every(p => unityAnswers[p.id] === p.unity)){ fb.className='feedback ok'; fb.innerHTML='ถูกต้องครับ! เก่งมาก 👏'; celebrateThenAdvance('room1'); }
+ else { markWrong('room1'); fb.className='feedback bad'; fb.innerHTML='ยังไม่ถูกทั้งหมดนะครับ ❌'+retryButton('resetUnity'); }
 }
 function resetUnity(){ unityAnswers={}; unitySelectedCard=null; initUnity(); document.getElementById('fb-room1').innerHTML=''; }
 function retryButton(fnName){ return `<button class="btn retry btn-sm" onclick="${fnName}()">🔄 ลองใหม่</button>`; }
 
 /* ---------------- GENERIC QUIZ ENGINE (rooms 2,4,7,8,9,10 — 5 Qs each) ---------------- */
 const OPTION_SETS = {
-  balance:[{label:'สมมาตร (Symmetric)',val:'sym'},{label:'อสมมาตร (Asymmetric)',val:'asym'}],
-  movement:[{label:'〜 เส้นโค้ง',val:'curve'},{label:'→ เส้นตรง',val:'straight'},{label:'⚡ ซิกแซก',val:'zigzag'}],
-  movementAlt:[{label:'เคลื่อนไหวจริง (Actual)',val:'actual'},{label:'เคลื่อนไหวโดยนัย (Implied)',val:'implied'},{label:'นิ่ง (Static)',val:'static'}],
-  rhythmType:[{label:'จังหวะสม่ำเสมอ (Regular)',val:'regular'},{label:'จังหวะสลับ (Alternating)',val:'alternating'},{label:'จังหวะเพิ่มขึ้นเรื่อยๆ (Progressive)',val:'progressive'}],
-  truefalse:[{label:'จริง (True)',val:'true'},{label:'เท็จ (False)',val:'false'}],
-  emphasistech:[{label:'สีตัดกัน (Contrast)',val:'contrast'},{label:'ขนาดใหญ่ผิดปกติ (Scale)',val:'scale'},{label:'ตำแหน่งกึ่งกลาง (Placement)',val:'placement'},{label:'เส้นนำสายตา (Leading Lines)',val:'lines'}],
+ balance:[{label:'สมดุล',val:'sym'},{label:'ไม่สมดุล',val:'asym'}],
+ movement:[{label:'〜 เส้นโค้ง',val:'curve'},{label:'→ เส้นตรง',val:'straight'},{label:'⚡ ซิกแซก',val:'zigzag'}],
+ movementAlt:[{label:'เคลื่อนไหว (Movement)',val:'movement'},{label:'นิ่ง (Static)',val:'static'}],
+ rhythmType:[{label:'จังหวะสม่ำเสมอ (Regular)',val:'regular'},{label:'จังหวะสลับ (Alternating)',val:'alternating'},{label:'จังหวะเพิ่มขึ้นเรื่อยๆ (Progressive)',val:'progressive'}],
+ truefalse:[{label:'จริง (True)',val:'true'},{label:'เท็จ (False)',val:'false'}],
+ emphasistech:[{label:'สีตัดกัน (Contrast)',val:'contrast'},{label:'ขนาดใหญ่ผิดปกติ (Scale)',val:'scale'},{label:'ตำแหน่งกึ่งกลาง (Placement)',val:'placement'},{label:'เส้นนำสายตา (Leading Lines)',val:'lines'}],
 };
-const QUIZ_OPTION_KEY = {room2:'balance', room4:'movement', room7:'movementAlt', room8:'rhythmType', room9:'truefalse', room10:'emphasistech'};
+const QUIZ_OPTION_KEY = {room2:'balance', room4:'movement', room7:'movementAlt', room8:'rhythmType', room10:'emphasistech'};
 const QUESTION_SETS = {
-  room2:[
-    {url:ART.venus, label:'The Birth of Venus – Botticelli', ans:'sym'},
-    {url:ART.nightwatch, label:'The Night Watch – Rembrandt', ans:'asym'},
-    {url:ART.kiss, label:'The Kiss – Klimt', ans:'asym'},
-    {url:ART.raphael, label:'The School of Athens – Raphael', ans:'sym'},
-    {url:ART.impression, label:'Impression, Sunrise – Monet', ans:'asym'},
-  ],
-  room4:[
-    {url:ART.wave, label:'The Great Wave – Hokusai', ans:'curve'},
-    {url:ART.starry, label:'Starry Night – Van Gogh', ans:'curve'},
-    {url:ART.gothic, label:'American Gothic – Wood', ans:'straight'},
-    {url:ART.sunflower, label:'Sunflowers – Van Gogh', ans:'zigzag'},
-    {url:ART.lilies, label:'Water Lilies – Monet', ans:'curve'},
-  ],
-  room7:[
-    {url:ART.wave, label:'The Great Wave – Hokusai', ans:'actual'},
-    {url:ART.nightwatch, label:'The Night Watch – Rembrandt', ans:'implied'},
-    {url:ART.whistler, label:"Whistler's Mother – Whistler", ans:'static'},
-    {url:ART.impression, label:'Impression, Sunrise – Monet', ans:'implied'},
-    {url:ART.michelangelo, label:'The Creation of Adam – Michelangelo', ans:'implied'},
-  ],
-  room8:[
-    {url:ART.wave, label:'The Great Wave – Hokusai', ans:'progressive'},
-    {url:ART.sunflower, label:'Sunflowers – Van Gogh', ans:'regular'},
-    {url:ART.gothic, label:'American Gothic – Wood', ans:'alternating'},
-    {url:ART.lilies, label:'Water Lilies – Monet', ans:'regular'},
-    {url:ART.kiss, label:'The Kiss – Klimt', ans:'alternating'},
-  ],
-  room9:[
-    {url:ART.nightwatch, label:'The Night Watch – Rembrandt · ภาพนี้มีเอกภาพหรือไม่?', ans:'true'},
-    {url:ART.venus, label:'The Birth of Venus – Botticelli · ภาพนี้มีเอกภาพหรือไม่?', ans:'true'},
-    {url:ART.kiss, label:'The Kiss – Klimt · ภาพนี้มีเอกภาพหรือไม่?', ans:'true'},
-    {url:ART.gothic, label:'American Gothic – Wood · ภาพนี้มีเอกภาพหรือไม่?', ans:'false'},
-    {url:ART.davinci, label:'Vitruvian Man – Leonardo da Vinci · ภาพนี้มีเอกภาพหรือไม่?', ans:'true'},
-  ],
-  room10:[
-    {url:ART.nightwatch, label:'The Night Watch – Rembrandt · จุดเด่นเกิดจากเทคนิคใด?', ans:'lines'},
-    {url:ART.kiss, label:'The Kiss – Klimt · จุดเด่นเกิดจากเทคนิคใด?', ans:'contrast'},
-    {url:ART.venus, label:'The Birth of Venus – Botticelli · จุดเด่นเกิดจากเทคนิคใด?', ans:'placement'},
-    {url:ART.whistler, label:"Whistler's Mother · จุดเด่นเกิดจากเทคนิคใด?", ans:'contrast'},
-    {url:ART.impression, label:'Impression, Sunrise – Monet · จุดเด่นเกิดจากเทคนิคใด?', ans:'contrast'},
-  ],
+ room2:[
+ {url:iconSVG('sym',0), label:'ภาพตัวอย่าง A', ans:'sym', reason:'รูปทรงสองข้างมีขนาดและตำแหน่งเท่ากันรอบเส้นกึ่งกลาง จึงดูสมดุล'},
+ {url:iconSVG('asym',0), label:'ภาพตัวอย่าง B', ans:'asym', reason:'รูปทรงด้านซ้ายใหญ่กว่าด้านขวามาก น้ำหนักจึงไม่เท่ากัน'},
+ {url:iconSVG('sym',1), label:'ภาพตัวอย่าง C', ans:'sym', reason:'องค์ประกอบทั้งสองฝั่งมีขนาดใกล้เคียงกันรอบเส้นกึ่งกลาง'},
+ {url:iconSVG('asym',1), label:'ภาพตัวอย่าง D', ans:'asym', reason:'มีรูปทรงใหญ่อยู่ฝั่งเดียว ทำให้ภาพเอียงน้ำหนักไปด้านนั้น'},
+ ],
+ room4:[
+ {url:ART.wave, label:'The Great Wave – Hokusai', ans:'curve', reason:'เส้นโค้งของคลื่นพาสายตาเราไหลไปตามรูปทรงโค้งมน'},
+ {url:ART.starry, label:'Starry Night – Van Gogh', ans:'curve', reason:'ท้องฟ้าเป็นเส้นโค้งวนซ้ำกันหลายชั้นแบบก้นหอย'},
+ {url:ART.gothic, label:'American Gothic – Wood', ans:'straight', reason:'เส้นแนวตั้งของหน้าต่างและคราดทำให้ภาพดูนิ่งตรง ไม่โค้งหรือหักมุม'},
+ {url:ART.sunflower, label:'Sunflowers – Van Gogh', ans:'zigzag', reason:'ก้านและกลีบดอกที่เอียงไปมาสร้างจังหวะซิกแซกเล็กน้อย'},
+ {url:ART.lilies, label:'Water Lilies – Monet', ans:'curve', reason:'ใบบัวและเงาสะท้อนบนน้ำโค้งไปมาอย่างนุ่มนวล'},
+ ],
+ room7:[
+ {url:ART.wave, label:'The Great Wave – Hokusai', ans:'movement', reason:'คลื่นกำลังเคลื่อนไหวอยู่จริงตามธรรมชาติ'},
+ {url:ART.starry, label:'Starry Night – Van Gogh', ans:'movement', reason:'เส้นโค้งบนท้องฟ้าทำให้รู้สึกถึงการเคลื่อนไหว ทั้งที่เป็นภาพนิ่ง'},
+ {url:ART.gothic, label:'American Gothic – Wood', ans:'static', reason:'คนทั้งสองยืนนิ่งเป็นทางการ ไม่มีท่าทางบ่งบอกการเคลื่อนไหว'},
+ {url:ART.sunflower, label:'Sunflowers – Van Gogh', ans:'static', reason:'เป็นภาพนิ่งของดอกไม้ในแจกัน ไม่มีการเคลื่อนไหวใดๆ'},
+ {url:ART.lilies, label:'Water Lilies – Monet', ans:'movement', reason:'ผิวน้ำที่ดูกระเพื่อมเบาๆ ทำให้รู้สึกถึงการเคลื่อนไหวแม้ภาพจะนิ่ง'},
+ ],
+ room8:[
+ {url:iconSVG('regular',0), label:'ภาพตัวอย่าง A', ans:'regular', reason:'รูปทรงขนาดเท่ากันเรียงห่างเท่าๆ กันซ้ำไปเรื่อยๆ อย่างสม่ำเสมอ'},
+ {url:iconSVG('alternating',0), label:'ภาพตัวอย่าง B', ans:'alternating', reason:'รูปทรงใหญ่และเล็กสลับกันไปเป็นจังหวะซ้ำๆ'},
+ {url:iconSVG('progressive',0), label:'ภาพตัวอย่าง C', ans:'progressive', reason:'รูปทรงค่อยๆ ใหญ่ขึ้นเรื่อยๆ จากซ้ายไปขวา'},
+ ],
+ room10:[
+ {url:iconSVG('scale',0), label:'ภาพตัวอย่าง A · จุดเด่นเกิดจากเทคนิคใด?', ans:'scale', reason:'รูปทรงหนึ่งถูกวาดให้ใหญ่กว่ารูปทรงอื่นมาก ทำให้ดูโดดเด่นทันที'},
+ {url:iconSVG('placement',0), label:'ภาพตัวอย่าง B · จุดเด่นเกิดจากเทคนิคใด?', ans:'placement', reason:'รูปทรงถูกวางไว้ตรงกึ่งกลางพอดี สายตาจึงตกที่นั่นก่อน'},
+ {url:iconSVG('contrast',0), label:'ภาพตัวอย่าง C · จุดเด่นเกิดจากเทคนิคใด?', ans:'contrast', reason:'สีสว่างตัดกับพื้นหลังสีเข้ม ทำให้รูปทรงเด่นขึ้นมาทันที'},
+ {url:iconSVG('lines',0), label:'ภาพตัวอย่าง D · จุดเด่นเกิดจากเทคนิคใด?', ans:'lines', reason:'เส้นทุกเส้นชี้เข้าหาจุดกึ่งกลาง พาสายตาไปยังจุดนั้น'},
+ {url:iconSVG('placement',1), label:'ภาพตัวอย่าง E · จุดเด่นเกิดจากเทคนิคใด?', ans:'placement', reason:'รูปทรงอยู่กึ่งกลางพอดีระหว่างเส้นแนวตั้งและแนวนอน'},
+ ],
 };
 let quizState = {};
-function initQuizRoom(roomKey){ quizState[roomKey] = {index:0, selected:null}; renderQuiz(roomKey); }
+function initQuizRoom(roomKey){ quizState[roomKey] = {index:0, frontier:0, selected:null, answers:{}}; renderQuiz(roomKey); }
 function renderQuiz(roomKey){
-  const qs = QUESTION_SETS[roomKey], st = quizState[roomKey], q = qs[st.index];
-  const opts = OPTION_SETS[QUIZ_OPTION_KEY[roomKey]];
-  const container = document.getElementById('quizBody-'+roomKey);
-  container.innerHTML = `<p class="hint">ข้อที่ ${st.index+1} / ${qs.length}</p>
-    <div class="art-card" style="max-width:280px;margin:0 auto;"><img src="${q.url}" alt="${q.label}"><div class="label">${q.label}</div></div>
-    <div class="choice-row" id="qchoices-${roomKey}"></div>`;
-  const row = document.getElementById('qchoices-'+roomKey);
-  opts.forEach(o=>{
-    const btn = document.createElement('div'); btn.className='choice-btn'; btn.textContent = o.label;
-    btn.onclick = ()=>{ row.querySelectorAll('.choice-btn').forEach(b=>b.classList.remove('selected')); btn.classList.add('selected'); quizState[roomKey].selected = o.val; };
-    row.appendChild(btn);
-  });
-  document.getElementById('fb-'+roomKey).innerHTML='';
+ const qs = QUESTION_SETS[roomKey], st = quizState[roomKey];
+ if(st.index >= qs.length) st.index = qs.length-1;
+ const q = qs[st.index];
+ const opts = OPTION_SETS[QUIZ_OPTION_KEY[roomKey]];
+ const container = document.getElementById('quizBody-'+roomKey);
+ const reviewTag = st.index < st.frontier ? ' <span style="color:var(--good);">✔️ ตอบแล้ว (แก้ไขได้)</span>' : '';
+ container.innerHTML = `<p class="hint">ข้อที่ ${st.index+1} / ${qs.length}${reviewTag}</p>
+ <div class="art-card" style="max-width:280px;margin:0 auto;"><img src="${q.url}" alt="${q.label}"><div class="label">${q.label}</div></div>
+ <div class="choice-row" id="qchoices-${roomKey}"></div>`;
+ const row = document.getElementById('qchoices-'+roomKey);
+ const prevAnswer = st.answers[st.index];
+ st.selected = prevAnswer || null;
+ opts.forEach(o=>{
+ const btn = document.createElement('div'); btn.className='choice-btn' + (prevAnswer===o.val ? ' selected' : ''); btn.textContent = o.label;
+ btn.onclick = ()=>{ row.querySelectorAll('.choice-btn').forEach(b=>b.classList.remove('selected')); btn.classList.add('selected'); quizState[roomKey].selected = o.val; };
+ row.appendChild(btn);
+ });
+ document.getElementById('fb-'+roomKey).innerHTML='';
 }
 function checkQuiz(roomKey){
-  const st = quizState[roomKey], qs = QUESTION_SETS[roomKey], q = qs[st.index];
-  const fb = document.getElementById('fb-'+roomKey);
-  if(!st.selected){ fb.className='feedback bad'; fb.innerHTML='เลือกคำตอบก่อนนะครับ'; return; }
-  if(st.selected === q.ans){
-    st.index++;
-    if(st.index >= qs.length){ fb.className='feedback ok'; fb.innerHTML='ถูกต้องครบทุกข้อ!'; celebrateThenAdvance(roomKey); }
-    else { fb.className='feedback ok'; fb.innerHTML='ถูกต้อง! ไปข้อต่อไป'; st.selected=null; setTimeout(()=>renderQuiz(roomKey), 450); }
-  } else { markWrong(roomKey); fb.className='feedback bad'; fb.innerHTML='ยังไม่ถูกนะครับ ลองใหม่อีกครั้ง'; }
+ const st = quizState[roomKey], qs = QUESTION_SETS[roomKey], q = qs[st.index];
+ const fb = document.getElementById('fb-'+roomKey);
+ if(!st.selected){ fb.className='feedback bad'; fb.innerHTML='เลือกคำตอบก่อนนะครับ'; return; }
+ st.answers[st.index] = st.selected;
+ const reasonHtml = q.reason ? `<br><span style="font-size:12px;"> ${q.reason}</span>` : '';
+ if(st.selected === q.ans){
+ if(st.index === st.frontier){
+ st.frontier++;
+ if(st.frontier >= qs.length){ fb.className='feedback ok'; fb.innerHTML='ถูกต้องครบทุกข้อ! 🎉'+reasonHtml; celebrateThenAdvance(roomKey); }
+ else { fb.className='feedback ok'; fb.innerHTML='ถูกต้อง! 👏'+reasonHtml; st.index = st.frontier; setTimeout(()=>renderQuiz(roomKey), 1400); }
+ } else {
+ fb.className='feedback ok'; fb.innerHTML='ถูกต้อง! (แก้ไขคำตอบแล้ว) 👏'+reasonHtml;
+ if(st.index < st.frontier){ setTimeout(()=>{ st.index++; renderQuiz(roomKey); }, 1400); }
+ }
+ } else { markWrong(roomKey); fb.className='feedback bad'; fb.innerHTML='ยังไม่ถูกนะครับ ลองใหม่อีกครั้ง ❌'+reasonHtml; }
 }
 
-/* ---------------- ROOM 3: EMPHASIS (5 rounds, captioned) ---------------- */
+/* ---------------- ROOM 3: EMPHASIS (3 rounds, captioned) ---------------- */
 const EMPHASIS_ROUNDS = [
-  {url:ART.pearl, label:'Girl with a Pearl Earring – Vermeer', ratio:'7/8', note:'จุดเด่นคือใบหน้าด้านบนตรงกลางของหญิงสาว',
-    spots:[{x:50,y:26,c:true},{x:70,y:62,c:false},{x:28,y:65,c:false},{x:50,y:82,c:false}]},
-  {url:ART.nightwatch, label:'The Night Watch – Rembrandt', ratio:'5/6', note:'จุดเด่นคือบุคคลสองคนตรงกลางด้านหน้า (กัปตันกับร้อยโท)',
-    spots:[{x:45,y:45,c:true},{x:75,y:28,c:false},{x:18,y:60,c:false},{x:62,y:80,c:false}]},
-  {url:ART.monetdinner, label:'Intérieur, Après dîner – Claude Monet', ratio:'13/10', note:'จุดเด่นคือโคมไฟด้านซ้ายของภาพ',
-    spots:[{x:22,y:24,c:true},{x:70,y:20,c:false},{x:75,y:65,c:false},{x:35,y:80,c:false}]},
+ {url:ART.pearl, label:'Girl with a Pearl Earring – Vermeer', ratio:'7/8', note:'จุดเด่นคือใบหน้าด้านบนตรงกลางของหญิงสาว',
+ spots:[{x:50,y:26,c:true},{x:70,y:62,c:false},{x:28,y:65,c:false},{x:50,y:82,c:false}]},
+ {url:ART.nightwatch, label:'The Night Watch – Rembrandt', ratio:'5/6', note:'จุดเด่นคือบุคคลสองคนตรงกลางด้านหน้า (กัปตันกับร้อยโท)',
+ spots:[{x:45,y:45,c:true},{x:75,y:28,c:false},{x:18,y:60,c:false},{x:62,y:80,c:false}]},
+ {url:ART.monetdinner, label:'Intérieur, Après dîner – Claude Monet', ratio:'13/10', note:'จุดเด่นคือโคมไฟด้านซ้ายของภาพ',
+ spots:[{x:22,y:24,c:true},{x:70,y:20,c:false},{x:75,y:65,c:false},{x:35,y:80,c:false}]},
 ];
-let emphasisState = {index:0};
-function initEmphasisRoom(){ emphasisState={index:0}; renderEmphasisRound(); }
+let emphasisState = {index:0, frontier:0};
+function initEmphasisRoom(){ emphasisState={index:0, frontier:0}; renderEmphasisRound(); }
 function renderEmphasisRound(){
-  const r = EMPHASIS_ROUNDS[emphasisState.index];
-  const spotsHtml = r.spots.map((s,i)=>`<div class="hotspot" style="top:${s.y}%; left:${s.x}%; z-index:3;" onclick="checkEmphasis(this,${s.c})">${i+1}</div>`).join('');
-  document.getElementById('quizBody-room3').innerHTML = `<p class="hint">ข้อที่ ${emphasisState.index+1} / ${EMPHASIS_ROUNDS.length} · ${r.label}</p>
-    <div class="hotspot-wrap art-card" style="max-width:320px;margin:0 auto;aspect-ratio:${r.ratio};"><img src="${r.url}" alt="${r.label}">${spotsHtml}<div class="label">${r.label}</div></div>`;
-  document.getElementById('fb-room3').innerHTML='';
+ if(emphasisState.index >= EMPHASIS_ROUNDS.length) emphasisState.index = EMPHASIS_ROUNDS.length-1;
+ const r = EMPHASIS_ROUNDS[emphasisState.index];
+ const spotsHtml = r.spots.map((s,i)=>`<div class="hotspot" style="top:${s.y}%; left:${s.x}%; z-index:3;" onclick="checkEmphasis(this,${s.c})">${i+1}</div>`).join('');
+ const reviewTag = emphasisState.index < emphasisState.frontier ? ' <span style="color:var(--good);">✔️ ตอบแล้ว (แก้ไขได้)</span>' : '';
+ document.getElementById('quizBody-room3').innerHTML = `<p class="hint">ข้อที่ ${emphasisState.index+1} / ${EMPHASIS_ROUNDS.length} · ${r.label}${reviewTag}</p>
+ <div class="hotspot-wrap art-card" style="max-width:320px;margin:0 auto;aspect-ratio:${r.ratio};"><img src="${r.url}" alt="${r.label}">${spotsHtml}<div class="label">${r.label}</div></div>`;
+ document.getElementById('fb-room3').innerHTML='';
 }
 function checkEmphasis(el, isCorrect){
-  document.querySelectorAll('#screen-room3 .hotspot').forEach(h=>h.classList.remove('correct','wrong'));
-  const fb = document.getElementById('fb-room3');
-  if(isCorrect){
-    el.classList.add('correct');
-    const solvedNote = EMPHASIS_ROUNDS[emphasisState.index].note;
-    emphasisState.index++;
-    if(emphasisState.index >= EMPHASIS_ROUNDS.length){ fb.className='feedback ok'; fb.innerHTML='เยี่ยมมาก! '+solvedNote+' — ครบทุกข้อแล้ว'; celebrateThenAdvance('room3'); }
-    else { fb.className='feedback ok'; fb.innerHTML='ถูกต้อง! '+solvedNote+' ไปข้อต่อไป'; setTimeout(renderEmphasisRound, 900); }
-  } else { markWrong('room3'); el.classList.add('wrong'); fb.className='feedback bad'; fb.innerHTML='ยังไม่ใช่จุดนั้นนะครับ ลองใหม่'; }
+ document.querySelectorAll('#screen-room3 .hotspot').forEach(h=>h.classList.remove('correct','wrong'));
+ const fb = document.getElementById('fb-room3');
+ if(isCorrect){
+ el.classList.add('correct');
+ const solvedNote = EMPHASIS_ROUNDS[emphasisState.index].note;
+ if(emphasisState.index === emphasisState.frontier){
+ emphasisState.frontier++;
+ if(emphasisState.frontier >= EMPHASIS_ROUNDS.length){ fb.className='feedback ok'; fb.innerHTML='เยี่ยมมาก! '+solvedNote+' — ครบทุกข้อแล้ว 🎉'; celebrateThenAdvance('room3'); }
+ else { fb.className='feedback ok'; fb.innerHTML='ถูกต้อง! '+solvedNote+' ไปข้อต่อไป 👏'; emphasisState.index = emphasisState.frontier; setTimeout(renderEmphasisRound, 900); }
+ } else {
+ fb.className='feedback ok'; fb.innerHTML='ถูกต้อง! '+solvedNote+' 👏';
+ if(emphasisState.index < emphasisState.frontier){ setTimeout(()=>{ emphasisState.index++; renderEmphasisRound(); }, 900); }
+ }
+ } else { markWrong('room3'); el.classList.add('wrong'); fb.className='feedback bad'; fb.innerHTML='ยังไม่ใช่จุดนั้นนะครับ ลองใหม่ ❌'; }
 }
 
 /* ---------------- ROOM 5: CONTRAST (5 pairs, with images) ---------------- */
 const contrastPairs = [
-  {id:'p1a', pair:'p1', text:'คลื่นขนาดใหญ่', img:ART.wave},
-  {id:'p1b', pair:'p1', text:'เรือลำเล็กกลางคลื่น', img:ART.wave},
-  {id:'p2a', pair:'p2', text:'ท้องฟ้าสว่างเป็นประกาย', img:ART.starry},
-  {id:'p2b', pair:'p2', text:'หมู่บ้านมืดสงบด้านล่าง', img:ART.starry},
-  {id:'p3a', pair:'p3', text:'เสื้อผ้าสีเข้มของคู่สามีภรรยา', img:ART.gothic},
-  {id:'p3b', pair:'p3', text:'หน้าต่างโบสถ์สีอ่อน', img:ART.gothic},
-  {id:'p4a', pair:'p4', text:'พื้นหลังมืดสนิท', img:ART.pearl},
-  {id:'p4b', pair:'p4', text:'แสงสะท้อนบนไข่มุก', img:ART.pearl},
-  {id:'p5a', pair:'p5', text:'กลีบดอกสีเหลืองสดใส', img:ART.sunflower},
-  {id:'p5b', pair:'p5', text:'พื้นหลังสีทึบเรียบ', img:ART.sunflower},
+ {id:'p1a', pair:'p1', text:'คลื่นขนาดใหญ่', color:'#8B5A2B'},
+ {id:'p1b', pair:'p1', text:'เรือลำเล็กกลางคลื่น', color:'#5E2F16'},
+ {id:'p2a', pair:'p2', text:'ท้องฟ้าสว่างเป็นประกาย', color:'#2F4A7A'},
+ {id:'p2b', pair:'p2', text:'หมู่บ้านมืดสงบด้านล่าง', color:'#1c2c4a'},
+ {id:'p3a', pair:'p3', text:'เสื้อผ้าสีเข้มของคู่สามีภรรยา', color:'#3A2A1A'},
+ {id:'p3b', pair:'p3', text:'หน้าต่างโบสถ์สีอ่อน', color:'#A2632B'},
+ {id:'p4a', pair:'p4', text:'พื้นหลังมืดสนิท', color:'#2C2A24'},
+ {id:'p4b', pair:'p4', text:'แสงสะท้อนบนไข่มุก', color:'#C68F4F'},
+ {id:'p5a', pair:'p5', text:'กลีบดอกสีเหลืองสดใส', color:'#C98E2A'},
+ {id:'p5b', pair:'p5', text:'พื้นหลังสีทึบเรียบ', color:'#6B4A28'},
 ];
 let contrastSelected = null, contrastMatched = new Set();
 function initContrast(){
-  contrastSelected = null; contrastMatched = new Set();
-  document.getElementById('fb-room5').innerHTML='';
-  document.getElementById('contrastHint').textContent = 'จับคู่ให้ครบ 5 คู่';
-  const grid = document.getElementById('contrastGrid'); grid.innerHTML='';
-  [...contrastPairs].sort(()=>Math.random()-0.5).forEach(c=>{
-    const div = document.createElement('div'); div.className='match-chip'; div.dataset.pair=c.pair;
-    div.innerHTML = `<img src="${c.img}" alt="${c.text}"><span>${c.text}</span>`;
-    div.style.background = '#8A4B2A';
-    div.onclick = ()=>handleContrastClick(div);
-    grid.appendChild(div);
-  });
+ contrastSelected = null; contrastMatched = new Set();
+ document.getElementById('fb-room5').innerHTML='';
+ document.getElementById('contrastHint').textContent = 'จับคู่ให้ครบ 5 คู่';
+ const grid = document.getElementById('contrastGrid'); grid.innerHTML='';
+ [...contrastPairs].sort(()=>Math.random()-0.5).forEach(c=>{
+ const div = document.createElement('div'); div.className='match-chip'; div.dataset.pair=c.pair;
+ div.textContent = c.text;
+ div.style.background = c.color;
+ div.onclick = ()=>handleContrastClick(div);
+ grid.appendChild(div);
+ });
 }
 function handleContrastClick(el){
-  if(el.classList.contains('matched')) return;
-  if(!contrastSelected){ contrastSelected=el; el.classList.add('selected'); return; }
-  if(contrastSelected===el){ el.classList.remove('selected'); contrastSelected=null; return; }
-  const fb = document.getElementById('fb-room5');
-  if(contrastSelected.dataset.pair === el.dataset.pair){
-    contrastSelected.classList.add('matched'); el.classList.add('matched'); contrastSelected.classList.remove('selected');
-    contrastMatched.add(el.dataset.pair);
-    fb.className='feedback ok'; fb.innerHTML='จับคู่ถูกต้อง!'; contrastSelected=null;
-    document.getElementById('contrastHint').textContent = `จับคู่แล้ว ${contrastMatched.size}/5 คู่`;
-    if(contrastMatched.size===5){ celebrateThenAdvance('room5'); }
-  } else {
-    markWrong('room5'); fb.className='feedback bad'; fb.innerHTML='ยังไม่ตรงกันนะครับ ลองใหม่อีกครั้ง';
-    contrastSelected.classList.remove('selected'); contrastSelected=null;
-  }
+ if(el.classList.contains('matched')) return;
+ if(!contrastSelected){ contrastSelected=el; el.classList.add('selected'); return; }
+ if(contrastSelected===el){ el.classList.remove('selected'); contrastSelected=null; return; }
+ const fb = document.getElementById('fb-room5');
+ if(contrastSelected.dataset.pair === el.dataset.pair){
+ contrastSelected.classList.add('matched'); el.classList.add('matched'); contrastSelected.classList.remove('selected');
+ contrastMatched.add(el.dataset.pair);
+ fb.className='feedback ok'; fb.innerHTML='✅ จับคู่ถูกต้อง!'; contrastSelected=null;
+ document.getElementById('contrastHint').textContent = `จับคู่แล้ว ${contrastMatched.size}/5 คู่`;
+ if(contrastMatched.size===5){ celebrateThenAdvance('room5'); }
+ } else {
+ markWrong('room5'); fb.className='feedback bad'; fb.innerHTML='ยังไม่ตรงกันนะครับ ลองใหม่อีกครั้ง ❌';
+ contrastSelected.classList.remove('selected'); contrastSelected=null;
+ }
 }
 
 /* ---------------- ROOM 6: SECRET VOCABULARY (spelling, 10-min timer) ---------------- */
 const SPELL_WORDS = [
-  {word:'UNITY', hidden:[1,3], img:ART.venus, caption:'The Birth of Venus – Botticelli'},
-  {word:'CONTRAST', hidden:[1,4,6], img:ART.kiss, caption:'The Kiss – Klimt'},
-  {word:'RHYTHM', hidden:[0,3], img:ART.nightwatch, caption:'The Night Watch – Rembrandt'},
+ {word:'UNITY', hidden:[1,3], img:iconSVG('unity_true',0), caption:'รูปทรงเดียวกันซ้ำกันทั่วภาพ'},
+ {word:'CONTRAST', hidden:[1,4,6], img:iconSVG('contrast',0), caption:'สีสว่างตัดกับพื้นหลังสีเข้ม'},
+ {word:'RHYTHM', hidden:[0,3], img:iconSVG('regular',0), caption:'รูปทรงเรียงซ้ำอย่างมีจังหวะ'},
 ];
-let spellingSeconds = 25, spellingInterval = null;
+let spellingSeconds = 25, spellingInterval = null, spellingStarted = false;
 function initSpelling(){
-  renderSpellingRoom();
-  if(!spellingInterval){ spellingInterval = setInterval(spellingTick, 1000); }
+ spellingStarted = false;
+ renderSpellingIntro();
+}
+function renderSpellingIntro(){
+ const container = document.getElementById('quizBody-room6');
+ container.innerHTML = `
+ <div style="background:var(--paper); border:2px dashed var(--gold); border-radius:14px; padding:16px 18px; text-align:center;">
+ <p style="font-family:'Kodchasan'; font-weight:700; font-size:15px; margin-bottom:8px;">📜 กติกาห้องนี้</p>
+ <p style="font-size:13px; line-height:1.6; color:#5c4a35;">
+ เติมตัวอักษรภาษาอังกฤษที่หายไปให้ครบทั้ง 3 คำ (คำศัพท์องค์ประกอบศิลป์)<br>
+ เมื่อกด "เริ่มจับเวลา" จะมีเวลาให้ทำทั้งหมด <b>25 วินาที</b><br>
+ ถ้าทำถูกครบภายในเวลาจะได้รับ กุญแจพิเศษ แต่ถ้าหมดเวลาก่อน จะต้องเริ่มกรอกคำศัพท์ใหม่ทั้งหมด (ไม่ได้กุญแจพิเศษรอบนั้น)
+ </p>
+ <button class="btn btn-sm" style="margin-top:12px;" onclick="startSpellingTimer()">▶ เริ่มจับเวลา</button>
+ </div>`;
+ document.getElementById('fb-room6').innerHTML='';
+}
+function startSpellingTimer(){
+ spellingStarted = true;
+ spellingSeconds = 25;
+ renderSpellingRoom();
+ if(spellingInterval) clearInterval(spellingInterval);
+ spellingInterval = setInterval(spellingTick, 1000);
 }
 function spellingTick(){
-  spellingSeconds--;
-  updateSpellingTimerDisplay();
-  if(spellingSeconds<=0){
-    markWrong('room6');
-    document.querySelectorAll('#quizBody-room6 input').forEach(inp=> inp.value='');
-    spellingSeconds = 25;
-    const fb = document.getElementById('fb-room6');
-    fb.className='feedback bad'; fb.innerHTML='⏰ หมดเวลา! กรุณากรอกคำศัพท์ใหม่ทั้งหมดครับ (ไม่ได้กุญแจพิเศษรอบนี้)';
-  }
+ spellingSeconds--;
+ updateSpellingTimerDisplay();
+ if(spellingSeconds<=0){
+ markWrong('room6');
+ clearInterval(spellingInterval); spellingInterval=null;
+ spellingStarted = false;
+ renderSpellingIntro();
+ const fb = document.getElementById('fb-room6');
+ fb.className='feedback bad'; fb.innerHTML='⏰ หมดเวลา! กรุณากดเริ่มจับเวลาใหม่และกรอกคำศัพท์ทั้งหมดอีกครั้งครับ (ไม่ได้กุญแจพิเศษรอบนี้)';
+ }
 }
 function updateSpellingTimerDisplay(){
-  const m = Math.floor(spellingSeconds/60), s = spellingSeconds%60;
-  const el = document.getElementById('spellTimer');
-  if(el) el.textContent = `⏱ เหลือเวลา ${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+ const m = Math.floor(spellingSeconds/60), s = spellingSeconds%60;
+ const el = document.getElementById('spellTimer');
+ if(el) el.textContent = `⏳ เหลือเวลา ${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
 }
 function renderSpellingRoom(){
-  const container = document.getElementById('quizBody-room6');
-  let html = `<p class="hint" id="spellTimer">⏱ เหลือเวลา 00:25</p><p class="hint">เติมตัวอักษรภาษาอังกฤษที่หายไปให้ครบทั้ง 3 คำ ภายใน 25 วินาที (คำศัพท์องค์ประกอบศิลป์)</p>`;
-  SPELL_WORDS.forEach((w,wi)=>{
-    html += `<div style="display:flex; gap:10px; align-items:center; margin:12px 0;">
-      <img src="${w.img}" alt="${w.caption}" style="width:56px;height:56px;object-fit:cover;border-radius:10px;border:3px solid #fff; box-shadow:0 3px 0 rgba(0,0,0,.2);">
-      <div>
-        <div style="font-size:11px;color:#6b5643;margin-bottom:4px;">${w.caption}</div>
-        <div style="display:flex; gap:4px;">`;
-    for(let i=0;i<w.word.length;i++){
-      if(w.hidden.includes(i)){
-        html += `<input type="text" maxlength="1" data-word="${wi}" data-idx="${i}" style="width:28px;height:32px;text-align:center;text-transform:uppercase;border:2px solid #cbb994;border-radius:6px;font-family:'Kodchasan';font-weight:700;">`;
-      } else {
-        html += `<div style="width:28px;height:32px;display:flex;align-items:center;justify-content:center;background:#fff;border-radius:6px;font-weight:700;border:2px solid var(--line);">${w.word[i]}</div>`;
-      }
-    }
-    html += `</div></div></div>`;
-  });
-  container.innerHTML = html;
-  document.getElementById('fb-room6').innerHTML='';
-  updateSpellingTimerDisplay();
+ const container = document.getElementById('quizBody-room6');
+ let html = `<p class="hint" id="spellTimer">⏳ เหลือเวลา 00:25</p><p class="hint">เติมตัวอักษรภาษาอังกฤษที่หายไปให้ครบทั้ง 3 คำ</p>`;
+ SPELL_WORDS.forEach((w,wi)=>{
+ html += `<div style="display:flex; gap:10px; align-items:center; margin:12px 0;">
+ <img src="${w.img}" alt="${w.caption}" style="width:56px;height:56px;object-fit:cover;border-radius:10px;border:3px solid #fff; box-shadow:0 3px 0 rgba(0,0,0,.2);">
+ <div>
+ <div style="font-size:11px;color:#6b5643;margin-bottom:4px;">${w.caption}</div>
+ <div style="display:flex; gap:4px;">`;
+ for(let i=0;i<w.word.length;i++){
+ if(w.hidden.includes(i)){
+ html += `<input type="text" maxlength="1" data-word="${wi}" data-idx="${i}" style="width:28px;height:32px;text-align:center;text-transform:uppercase;border:2px solid #cbb994;border-radius:6px;font-family:'Kodchasan';font-weight:700;">`;
+ } else {
+ html += `<div style="width:28px;height:32px;display:flex;align-items:center;justify-content:center;background:#fff;border-radius:6px;font-weight:700;border:2px solid var(--line);">${w.word[i]}</div>`;
+ }
+ }
+ html += `</div></div></div>`;
+ });
+ container.innerHTML = html;
+ document.getElementById('fb-room6').innerHTML='';
+ updateSpellingTimerDisplay();
 }
 function checkSpelling(){
-  let allCorrect = true;
-  SPELL_WORDS.forEach((w,wi)=>{
-    w.hidden.forEach(i=>{
-      const inp = document.querySelector(`input[data-word="${wi}"][data-idx="${i}"]`);
-      const val = (inp && inp.value ? inp.value : '').toUpperCase();
-      if(val !== w.word[i]) allCorrect = false;
-    });
-  });
-  const fb = document.getElementById('fb-room6');
-  if(allCorrect){
-    clearInterval(spellingInterval); spellingInterval=null;
-    fb.className='feedback ok'; fb.innerHTML='ถูกต้องครบทุกคำ! เก่งมาก';
-    celebrateThenAdvance('room6');
-  } else {
-    markWrong('room6');
-    fb.className='feedback bad'; fb.innerHTML='มีตัวอักษรผิดนะครับ ลองตรวจสอบอีกครั้ง';
-  }
+ if(!spellingStarted){ const fb=document.getElementById('fb-room6'); fb.className='feedback bad'; fb.innerHTML='กดเริ่มจับเวลาก่อนนะครับ ⏰'; return; }
+ let allCorrect = true;
+ SPELL_WORDS.forEach((w,wi)=>{
+ w.hidden.forEach(i=>{
+ const inp = document.querySelector(`input[data-word="${wi}"][data-idx="${i}"]`);
+ const val = (inp && inp.value ? inp.value : '').toUpperCase();
+ if(val !== w.word[i]) allCorrect = false;
+ });
+ });
+ const fb = document.getElementById('fb-room6');
+ if(allCorrect){
+ clearInterval(spellingInterval); spellingInterval=null; spellingStarted=false;
+ fb.className='feedback ok'; fb.innerHTML='ถูกต้องครบทุกคำ! เก่งมาก 🎉';
+ celebrateThenAdvance('room6');
+ } else {
+ markWrong('room6');
+ fb.className='feedback bad'; fb.innerHTML='มีตัวอักษรผิดนะครับ ลองตรวจสอบอีกครั้ง ❌';
+ }
 }
 
 /* ---------------- GUESS SCREEN ---------------- */
+const GUESS_OPTIONS = [
+ {id:'scream', url:ART.scream, name:'The Scream', correct:true},
+ {id:'starry', url:ART.starry, name:'Starry Night', correct:false},
+ {id:'wave', url:ART.wave, name:'The Great Wave off Kanagawa', correct:false},
+];
+let guessSelected = null, guessAttemptedWrong = false, goldMedalEarned = false;
+function renderGuessOptions(){
+ guessSelected = null;
+ const row = document.getElementById('guessOptions');
+ row.innerHTML='';
+ [...GUESS_OPTIONS].sort(()=>Math.random()-0.5).forEach(opt=>{
+ const card = document.createElement('div'); card.className='art-card';
+ card.innerHTML = `<img src="${opt.url}" alt="${opt.name}"><div class="label">${opt.name}</div>`;
+ card.onclick = ()=>{ row.querySelectorAll('.art-card').forEach(c=>c.classList.remove('selected','wrong')); card.classList.add('selected'); guessSelected = opt; };
+ row.appendChild(card);
+ });
+}
 function checkGuess(){
-  const input = document.getElementById('guessInput'); const fb = document.getElementById('fb-guess');
-  const val = input.value.trim().toLowerCase();
-  if(!val){ fb.className='feedback bad'; fb.innerHTML='พิมพ์คำตอบก่อนนะครับ'; return; }
-  if(GUESS_ANSWERS.includes(val)){
-    fb.className='feedback ok'; fb.innerHTML='ถูกต้อง! ไขคดีสำเร็จ 🎉';
-    setTimeout(()=> doorTransition(()=> finishGame(), 200, 700), 600);
-  } else {
-    fb.className='feedback bad'; fb.innerHTML='ยังไม่ถูกนะครับ ลองทบทวนเบาะแสอีกครั้ง';
-    input.style.animation='shake .35s'; setTimeout(()=> input.style.animation='', 400);
-  }
+ const fb = document.getElementById('fb-guess');
+ if(!guessSelected){ fb.className='feedback bad'; fb.innerHTML='เลือกภาพก่อนนะครับ'; return; }
+ if(guessSelected.correct){
+ fb.className='feedback ok'; fb.innerHTML='ถูกต้อง! ไขคดีสำเร็จ 🎉';
+ if(!guessAttemptedWrong) goldMedalEarned = true;
+ setTimeout(()=> doorTransition(()=> finishGame(), 200, 700), 600);
+ } else {
+ guessAttemptedWrong = true;
+ document.querySelectorAll('#guessOptions .art-card').forEach(c=>{ if(c.classList.contains('selected')) c.classList.add('wrong'); });
+ fb.className='feedback bad'; fb.innerHTML='ยังไม่ถูกนะครับ ลองทบทวนเบาะแสอีกครั้ง ❌';
+ }
 }
 
 /* ---------------- END ---------------- */
 function finishGame(){
-  goToScreen('screen-end');
-  document.getElementById('roccoHeroEnd').innerHTML = (CHARACTERS.find(c=>c.id===selectedCharacter) || CHARACTERS[2]).svg(110, customization);
-  document.getElementById('revealPainting').src = ART.scream;
-  document.getElementById('endStoryText').textContent = 'คดีคลี่คลาย! ภารโรงแอบซ่อนภาพ "The Scream" ของ Edvard Munch ไว้หลังชั้นหนังสือในห้องเก็บของเพื่อรอขายในตลาดมืด แต่นักสืบตัวน้อยอย่างคุณจับได้ทัน!';
-  document.getElementById('finalScoreText').textContent = `คะแนนรวม ${score} / ${MAX_SCORE}`;
-  const keyCount = Object.values(keysEarned).filter(Boolean).length;
-  document.getElementById('keyText').textContent = `🔑 กุญแจพิเศษที่สะสมได้ ${keyCount} / ${MAX_SCORE} ดอก (ตอบถูกตั้งแต่ครั้งแรก)`;
-  let rank = 'ผู้ช่วยนักสืบมือใหม่ 🔎';
-  if(score===10) rank='นักสืบศิลป์ระดับเพชร 💎';
-  else if(score>=8) rank='นักสืบศิลป์ระดับทอง 🥇';
-  else if(score>=6) rank='นักสืบศิลป์ระดับเงิน 🥈';
-  else if(score>=4) rank='นักสืบศิลป์ระดับทองแดง 🥉';
-  document.getElementById('rankText').textContent = 'ระดับ: '+rank;
-  const list = document.getElementById('clueLogList'); list.innerHTML='';
-  collectedClues.forEach(c=>{ const li=document.createElement('li'); li.textContent=c; list.appendChild(li); });
+ goToScreen('screen-end');
+ document.getElementById('roccoHeroEnd').innerHTML = (CHARACTERS.find(c=>c.id===selectedCharacter) || CHARACTERS[2]).svg(110, customization);
+ document.getElementById('revealPainting').src = ART.scream;
+ document.getElementById('endStoryText').textContent = 'คดีคลี่คลาย! ภารโรงแอบซ่อนภาพ "The Scream" ของ Edvard Munch ไว้หลังชั้นหนังสือในห้องเก็บของเพื่อรอขายในตลาดมืด แต่นักสืบตัวน้อยอย่างคุณจับได้ทัน!';
+ const list = document.getElementById('clueLogList'); list.innerHTML='';
+ collectedClues.forEach(c=>{ const li=document.createElement('li'); li.textContent=c; list.appendChild(li); });
 }
 
 function showPhotoScreen(){
-  goToScreen('screen-photo');
-  const charObj = CHARACTERS.find(c=>c.id===selectedCharacter) || CHARACTERS[2];
-  document.getElementById('photoAvatar').innerHTML = charObj.svg(150, customization);
-  document.getElementById('photoPlaqueName').textContent = playerName || 'นักสืบตัวน้อย';
-  document.getElementById('photoPlaqueRole').textContent = charObj.name + ' · พิพิธภัณฑ์ Art Detective';
-  const keyCount = Object.values(keysEarned).filter(Boolean).length;
-  document.getElementById('photoPlaqueStats').innerHTML = `⭐ คะแนน ${score}/${MAX_SCORE}<br>🔑 กุญแจ ${keyCount}/${MAX_SCORE}`;
-  const frameArts = [ART.starry, ART.wave, ART.mona];
-  document.querySelectorAll('.hang-frame img').forEach((img,i)=>{ img.src = frameArts[i]; });
+ goToScreen('screen-photo');
+ const charObj = CHARACTERS.find(c=>c.id===selectedCharacter) || CHARACTERS[2];
+ document.getElementById('photoAvatar').innerHTML = charObj.svg(90, customization);
+ document.getElementById('photoPlaqueName').textContent = playerName || 'นักสืบตัวน้อย';
+ document.getElementById('photoPlaqueRole').textContent = charObj.name;
+ const keyCount = Object.values(keysEarned).filter(Boolean).length;
+ document.getElementById('photoPlaqueStats').innerHTML = `⭐ คะแนน: ${score}/${MAX_SCORE}<br>🗝️ กุญแจ: ${keyCount}/${MAX_SCORE}`;
+ 
+ let rank = 'ผู้ช่วยนักสืบมือใหม่';
+ let medalEmoji = '';
+ 
+ if(keyCount === MAX_SCORE) {
+  rank = 'นักสืบศิลป์ระดับเพชร 💎';
+  medalEmoji = '💎';
+ } else if(keyCount >= 7) {
+  rank = 'นักสืบศิลป์ระดับทอง 🥇';
+  medalEmoji = '🥇';
+ } else if(keyCount >= 5) {
+  rank = 'นักสืบศิลป์ระดับเงิน 🥈';
+  medalEmoji = '🥈';
+ } else if(keyCount >= 3) {
+  rank = 'นักสืบศิลป์ระดับทองแดง 🥉';
+  medalEmoji = '🥉';
+ }
+ 
+ document.getElementById('photoPlaqueRank').textContent = 'ระดับ: '+rank;
+ 
+ const medalElement = document.getElementById('idCardMedal');
+ if (medalEmoji) {
+  medalElement.textContent = medalEmoji;
+  medalElement.style.display = 'block';
+ } else {
+  medalElement.style.display = 'none';
+ }
 }
 </script>
 </body>
